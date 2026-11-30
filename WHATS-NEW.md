@@ -1,6 +1,6 @@
 # What is new in LedgeKit v2
 
-New to LedgeKit? You can skip this page: start with "Get it" in `README.md`. This page is for people
+New to LedgeKit? You can skip this page: start with "How to start" in `README.md`. This page is for people
 who ran v1, and lists what changed.
 
 v2 is about one thing: getting from the kit to your first tailored CV fast, without losing any of
