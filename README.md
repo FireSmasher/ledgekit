@@ -5,9 +5,8 @@ Built by Saulog Enterprises.
 > ## Get it
 >
 > **Who it is for:** anyone with a **Mac**, a **paid Claude plan (Pro or Max)**, and **Google Chrome
-> with the Claude in Chrome extension**. You also connect **Gmail** (read only) and need **Python 3.9
-> or newer** (the Mac's Command Line Tools give you both Python and git). Claude Code needs a paid
-> plan, so LedgeKit does not work on the free plan.
+> with the Claude in Chrome extension**. You also connect **Gmail** (read only) and need **Python 3.10
+> or newer** (step 3 below). Claude Code needs a paid plan, so LedgeKit does not work on the free plan.
 >
 > **This is the v2 trial:** you are one of the first real users, so expect a rough edge or two and
 > tell us what broke (open an issue on this repo).
@@ -42,7 +41,12 @@ Built by Saulog Enterprises.
 > mkdir -p ~/Documents/Tools && mv -n ~/Downloads/ledgekit-main ~/Documents/Tools/LedgeKit
 > ```
 >
-> **3. Start it:**
+> **3. Check Python:** `python3 --version` must say 3.10 or higher. The Mac's own Python is 3.9, which
+> is too old for the CV packages. If yours says 3.9 or "not found", install Python from
+> https://www.python.org/downloads/macos/ (the macOS installer), double-click **Install
+> Certificates.command** in the Python folder that opens, then open a new Terminal window and check again.
+>
+> **4. Start it:**
 >
 > ```
 > cd ~/Documents/Tools/LedgeKit && claude "set me up"

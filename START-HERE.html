@@ -459,6 +459,7 @@ input[type=text],input[type=email],input[type=tel],textarea,select{background:va
 .cmd + ol.numbered{margin-top:24px}
 .numbered[start="3"]{counter-reset:n 2}
 .numbered[start="4"]{counter-reset:n 3}
+.numbered[start="5"]{counter-reset:n 4}
 .prompt .copy{background:var(--accent);color:var(--on-accent);min-height:40px;padding:0 18px;font-weight:600}
 .prompt .copy:hover{background:var(--accent-hover)}
 
@@ -747,7 +748,7 @@ input[type=text],input[type=email],input[type=tel],textarea,select{background:va
       <li><strong>A Mac.</strong> Windows: not yet. It comes later if enough people ask.</li>
       <li><strong>A paid Claude plan, Pro or Max.</strong> Claude Code does not run on the free plan.</li>
       <li><strong>Google Chrome with the Claude in Chrome extension.</strong> Ledge fills forms in it (step 05).</li>
-      <li><strong>Gmail</strong>, connected to Claude, read only (step 04), and <strong>Python 3.9 or newer</strong> (your Mac offers it in step 02).</li>
+      <li><strong>Gmail</strong>, connected to Claude, read only (step 04), and <strong>Python 3.10 or newer</strong> (step 02 shows how to check and get it).</li>
     </ul>
     <p class="needs-foot">This is the v2 trial: you are one of the first real users, so tell us on <a href="https://github.com/FireSmasher/ledgekit/issues">GitHub</a> if a step does not work. No kit yet? Step 02 gets Claude Code and the kit. Then open Claude Code in the kit folder and paste this prompt.</p>
   </div>
@@ -771,7 +772,7 @@ C. Which part? Run pwd.
    - Anywhere else: stop and tell me to run cd ~/Documents/Tools/LedgeKit &amp;&amp; claude first.
 
 PART 1: INSTALL (in the LedgeKit folder)
-1. Check that python3 --version is 3.9 or newer. If python3 is missing, run xcode-select --install, tell me to press Install in the window that opens, and wait until I say done. Check that git, if the kit is a git folder, works too.
+1. Check that python3 --version is 3.10 or newer (the Mac's own python3 is 3.9, which is too old for the CV packages). If it is missing or older, stop and tell me to install Python from https://www.python.org/downloads/macos/ (the macOS installer), double-click Install Certificates.command in the Python folder that opens, type /exit, open a new Terminal window and start again in the LedgeKit folder with this same prompt. Check that git, if the kit is a git folder, works too.
 2. Before you run the installer, read install/install.sh and tell me in five lines or fewer what it will change: which folders it creates, what it copies where, what it adds to ~/.claude/settings.json, and that it makes a dated backup of settings.json first. It also installs the CV packages in 02_ENGINE/requirements.txt with pip --user, which is expected. If it would do anything else (download and run any other code from the internet, delete files, use sudo, turn on a scheduled task or the submit mode), stop and show me the line.
 3. Run the installer for me, exactly this (if the kit folder is somewhere else, only the cd path changes). It takes about 7 minutes: run it in the background or with a 10 minute timeout, and wait for the line with passed and failed:
    cd ~/Documents/Tools/LedgeKit &amp;&amp; LEDGEKIT_NO_OPEN=1 bash install/install.sh --yes
@@ -854,10 +855,15 @@ PART 2: MY PROFILE (in ~/Documents/Agents/Ledge, after the restart)
     <li>Get the kit from GitHub. This puts it at <code class="ic">~/Documents/Tools/LedgeKit</code>.</li>
   </ol>
   <div class="cmd"><span class="k">Get</span><code>mkdir -p ~/Documents/Tools &amp;&amp; git clone https://github.com/FireSmasher/ledgekit.git ~/Documents/Tools/LedgeKit</code><button class="copy" type="button" aria-label="Copy the get command">Copy</button></div>
-  <p class="body cmd-note">The first time, your Mac may ask to install the <strong>command line developer tools</strong>. Press <strong>Install</strong>, wait until it finishes (this also gives you Python), then run the line again.</p>
+  <p class="body cmd-note">The first time, your Mac may ask to install the <strong>command line developer tools</strong>. Press <strong>Install</strong>, wait until it finishes, then run the line again.</p>
   <p class="body cmd-note">No git? Open <a href="https://github.com/FireSmasher/ledgekit">github.com/FireSmasher/ledgekit</a>, press <strong>Code</strong>, then <strong>Download ZIP</strong>. In Downloads, double-click <code class="ic">ledgekit-main.zip</code> if it is not a folder yet. Then move the <code class="ic">ledgekit-main</code> folder into place with its new name:</p>
   <div class="cmd"><span class="k">Move</span><code>mkdir -p ~/Documents/Tools &amp;&amp; mv -n ~/Downloads/ledgekit-main ~/Documents/Tools/LedgeKit</code><button class="copy" type="button" aria-label="Copy the move command">Copy</button></div>
   <ol class="numbered" start="4">
+    <li>Check Python. It must say <strong>3.10</strong> or higher.</li>
+  </ol>
+  <div class="cmd"><span class="k">Check</span><code>python3 --version</code><button class="copy" type="button" aria-label="Copy the check command">Copy</button></div>
+  <p class="body cmd-note">Says 3.9, or not found? The Mac's own Python is too old. Install Python from <a href="https://www.python.org/downloads/macos/">python.org/downloads/macos</a> (the macOS installer), double-click <strong>Install Certificates.command</strong> in the Python folder that opens, then open a new Terminal window and check again.</p>
+  <ol class="numbered" start="5">
     <li>Open Claude Code in the kit folder. Sign in when it asks, and say yes when it asks whether you trust this folder.</li>
   </ol>
   <div class="cmd"><span class="k">Open</span><code>cd ~/Documents/Tools/LedgeKit &amp;&amp; claude</code><button class="copy" type="button" aria-label="Copy the open command">Copy</button></div>

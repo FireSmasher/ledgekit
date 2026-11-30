@@ -14,7 +14,8 @@ step does not work.
 |---|---|
 | A Mac (Apple chip or Intel) | |
 | Claude Code, signed in with a Pro or Max plan | `claude --version` |
-| Python 3.9 or newer, and git | `python3 --version` and `git --version`. Missing? `xcode-select --install` |
+| Python 3.10 or newer | `python3 --version`. The Mac's own is 3.9, too old: install Python from python.org/downloads/macos, then double-click Install Certificates.command in the Python folder |
+| git | `git --version`. Missing? `xcode-select --install` |
 | Google Chrome with the Claude in Chrome extension, connected | in Claude Code: `/chrome` |
 | The Gmail connector, on the account you apply from | on claude.ai: Settings, Connectors, Gmail. Then in Claude Code: `/mcp` lists it |
 

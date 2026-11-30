@@ -16,7 +16,7 @@ C. Which part? Run pwd.
    - Anywhere else: stop and tell me to run cd ~/Documents/Tools/LedgeKit && claude first.
 
 PART 1: INSTALL (in the LedgeKit folder)
-1. Check that python3 --version is 3.9 or newer. If python3 is missing, run xcode-select --install, tell me to press Install in the window that opens, and wait until I say done. Check that git, if the kit is a git folder, works too.
+1. Check that python3 --version is 3.10 or newer (the Mac's own python3 is 3.9, which is too old for the CV packages). If it is missing or older, stop and tell me to install Python from https://www.python.org/downloads/macos/ (the macOS installer), double-click Install Certificates.command in the Python folder that opens, type /exit, open a new Terminal window and start again in the LedgeKit folder with this same prompt. Check that git, if the kit is a git folder, works too.
 2. Before you run the installer, read install/install.sh and tell me in five lines or fewer what it will change: which folders it creates, what it copies where, what it adds to ~/.claude/settings.json, and that it makes a dated backup of settings.json first. It also installs the CV packages in 02_ENGINE/requirements.txt with pip --user, which is expected. If it would do anything else (download and run any other code from the internet, delete files, use sudo, turn on a scheduled task or the submit mode), stop and show me the line.
 3. Run the installer for me, exactly this (if the kit folder is somewhere else, only the cd path changes). It takes about 7 minutes: run it in the background or with a 10 minute timeout, and wait for the line with passed and failed:
    cd ~/Documents/Tools/LedgeKit && LEDGEKIT_NO_OPEN=1 bash install/install.sh --yes

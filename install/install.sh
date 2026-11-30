@@ -12,7 +12,7 @@ if [ -z "${BASH_VERSION:-}" ]; then exec /bin/bash "$0" "$@"; fi
 #
 # Safe to run again: every step checks what is already there. Nothing is deleted; anything it
 # replaces is moved aside with a date in its name.
-#   1. checks python3 (3.9 or newer) and the claude command
+#   1. checks python3 (3.10 or newer) and the claude command
 #   2. puts the Ledge folder in place (LEDGE_HOME, default ~/Documents/Agents/Ledge); your own files are never overwritten
 #   3. checks the Python packages the CV engine needs, and asks before installing them
 #   4. copies the skills to ~/.claude/skills
@@ -45,8 +45,11 @@ ask() { printf '%s [y/N] ' "$1"; if [ "$ASSUME_YES" = "1" ]; then echo "yes (--y
 
 echo "1/8 python3 and claude"
 PY="$(command -v python3 || true)"
-if [ -z "$PY" ] || ! "$PY" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)'; then
-  echo "    python3 3.9 or newer is needed. Install it (Xcode command line tools or Homebrew), then run this again."
+if [ -z "$PY" ] || ! "$PY" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)'; then
+  echo "    python3 3.10 or newer is needed: the CV packages need it, and the Mac's own python3 is 3.9."
+  echo "    Install Python from https://www.python.org/downloads/macos/ (the macOS installer), then"
+  echo "    double-click Install Certificates.command in the Python folder that opens, open a new"
+  echo "    Terminal window, check python3 --version, and run this again."
   exit 1
 fi
 if "$PY" -c 'import sys; sys.exit(0 if sys.prefix != sys.base_prefix else 1)'; then
@@ -116,8 +119,10 @@ then echo "    fpdf2, pdfplumber and pypdfium2 found, at the versions requiremen
       tail -n 5 "$PIPLOG" | sed 's/^/    /'
       if grep -q "externally-managed-environment" "$PIPLOG"; then
         echo "    This python3 ($PY) is managed by Homebrew, which refuses pip --user. Do not use sudo or"
-        echo "    --break-system-packages. Put the Mac's own python3 first and run this again:"
-        echo "      echo 'export PATH=/usr/bin:\$PATH' >> ~/.zshrc, open a new Terminal, then bash install/install.sh"
+        echo "    --break-system-packages. Install Python from https://www.python.org/downloads/macos/, put it first,"
+        echo "    and run this again:"
+        echo "      echo 'export PATH=/Library/Frameworks/Python.framework/Versions/Current/bin:\$PATH' >> ~/.zshrc,"
+        echo "      open a new Terminal, then bash install/install.sh"
       else
         echo "    pip refused. Run the command above yourself and run this again."
       fi
