@@ -5,7 +5,7 @@ Made by Saulog Enterprises, 30 Nov 2026.
 ## A note on what you see
 
 - **Everything in the ad is made up for the demo.** The candidate (Mira Solberg), her CV, the
-  employers on her CV, Lumenfeld GmbH, the interviewer, the emails, the hiring rules and every
+  company she applies to, the interviewer, the emails, the hiring rules and every
   application are invented. No real person's data appears.
 - **Company names and logos belong to their owners.** They appear only to show the kinds of job
   postings and job systems LedgeKit reads. No company made, sponsors, endorses or uses LedgeKit, and no
