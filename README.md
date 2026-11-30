@@ -58,13 +58,7 @@ Built by Saulog Enterprises.
 
 ## See it work
 
-**The 64 second ad** (sound on, subtitles built in). Click the picture to play it:
-
-[![LedgeKit ad: click to play](media/ledgekit-ad-poster.jpg)](media/ledgekit-ad.mp4)
-
-Everyone and every company story in the ad is made up for the demo. Logos belong to their owners and
-appear only to show which job systems LedgeKit reads; no company endorses it. Full credits and
-licences: [media/CREDITS.md](media/CREDITS.md).
+**Video coming soon.** A short ad that shows LedgeKit at work is being finished.
 
 LedgeKit is a complete job application system that runs on your Mac, inside Claude Code. It finds jobs,
 cuts the ones that do not fit, builds a CV and cover letter tailored to each posting from facts you have
