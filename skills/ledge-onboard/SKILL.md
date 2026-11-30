@@ -378,7 +378,7 @@ did not adopt.
    python3 -B 07_OPS/ledgecfg.py
    ```
    Every line must say PASS and there must be no "Running on the EXAMPLE config" warning.
-3. **Self-test.** From the LedgeKit folder (ask the owner where they unzipped it if you do not know):
+3. **Self-test.** From the LedgeKit folder (usually `~/Documents/Tools/LedgeKit`; ask the owner where they put it if it is not there):
    `bash install/selftest.sh`. Report each failure in plain
    words with its fix. If `install/selftest.sh` is not there, run these instead and say that the
    self-test script was missing:

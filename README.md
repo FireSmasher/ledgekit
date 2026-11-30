@@ -2,6 +2,60 @@ Built by Saulog Enterprises.
 
 # LedgeKit: your own job application system
 
+> ## Get it
+>
+> **Who it is for:** anyone with a **Mac**, a **paid Claude plan (Pro or Max)**, and **Google Chrome
+> with the Claude in Chrome extension**. You also connect **Gmail** (read only) and need **Python 3.9
+> or newer** (the Mac's Command Line Tools give you both Python and git). Claude Code needs a paid
+> plan, so LedgeKit does not work on the free plan.
+>
+> **This is the v2 trial:** you are one of the first real users, so expect a rough edge or two and
+> tell us what broke (open an issue on this repo).
+>
+> **Windows: not yet.** LedgeKit runs on a Mac only. A Windows version comes later if enough people ask.
+>
+> **Step by step guide, in your browser:** https://firesmasher.github.io/ledgekit/
+>
+> **1. Install Claude Code** (open Terminal: Command and Space, type Terminal, press Return):
+>
+> ```
+> curl -fsSL https://claude.ai/install.sh | bash
+> ```
+>
+> If Terminal then says `command not found: claude`, run
+> `echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc && source ~/.zshrc` and try again.
+>
+> **2. Get the kit** into `~/Documents/Tools/LedgeKit`:
+>
+> ```
+> mkdir -p ~/Documents/Tools && git clone https://github.com/FireSmasher/ledgekit.git ~/Documents/Tools/LedgeKit
+> ```
+>
+> The first time you use git, your Mac may open a window asking to install the "command line
+> developer tools". Press **Install**, wait until it is done (a few minutes), then run the line again.
+>
+> **No git?** On this page press the green **Code** button, then **Download ZIP**. Open your Downloads
+> folder and double-click `ledgekit-main.zip` if it is not a folder yet. You now have a folder called
+> `ledgekit-main`. Move it and give it the right name with this one line:
+>
+> ```
+> mkdir -p ~/Documents/Tools && mv -n ~/Downloads/ledgekit-main ~/Documents/Tools/LedgeKit
+> ```
+>
+> **3. Start it:**
+>
+> ```
+> cd ~/Documents/Tools/LedgeKit && claude "set me up"
+> ```
+>
+> Sign in when Claude Code asks, and say yes when it asks whether you trust this folder. Claude opens
+> the guide (`START-HERE.html`) in your browser. Copy the setup prompt from its Welcome page, paste it
+> into Claude Code, and Claude does the rest, asking you only what it needs.
+
+## See it work
+
+<!-- TODO(main session): add the two ad videos from media/ here (title line plus one video each). -->
+
 LedgeKit is a complete job application system that runs on your Mac, inside Claude Code. It finds jobs,
 cuts the ones that do not fit, builds a CV and cover letter tailored to each posting from facts you have
 proved, has a panel of reviewers score every CV, checks everything again, fills the application form,
@@ -18,8 +72,9 @@ on a CV, a letter, an email or a form. This README says "Ledge" for whatever nam
 
 It works for anyone: any country, any field, a student or someone with 20 years of experience.
 
-**Start here:** open `START-HERE.html` (double-click it, or `open START-HERE.html`). It lists what to
-install, the one install command, and a form for all your answers that you fill in at your own pace.
+**Start here:** follow "Get it" above. The guide is `START-HERE.html` in the kit folder (or online at
+https://firesmasher.github.io/ledgekit/). It lists what to install, the one install command, and a
+form for all your answers that you fill in at your own pace.
 Then `SETUP.md` (about 20 minutes) and `ONBOARDING.md` (about 15 minutes of chat once your answers
 file is in). `WHATS-NEW.md` lists what changed in v2. Free for personal, non-commercial use (see
 Licence at the end).
@@ -251,7 +306,8 @@ roster and how they fit together is `Ledge/08_AGENTS/README.md`; which model eac
 | `skills/` | The Claude Code skills: `ledge`, `ledge-onboard`, `ledge-audit`, the agent skills, `interview-prep`, `web-scraping` |
 | `guards/` | The fixed guards |
 | `install/` | The installer, the scheduled tasks and their launchd templates, the schemas for facts, country norms and dossiers |
-| `START-HERE.html` | The download guide and the answers form. Open it first |
+| `START-HERE.html` | The setup guide and the answers form. Open it first (also online at https://firesmasher.github.io/ledgekit/) |
+| `index.html`, `.nojekyll` | Let GitHub Pages show the guide at the address above |
 | `CLAUDE.md` | What Claude does when you hand it this kit |
 | `SETUP.md`, `ONBOARDING.md`, `WHATS-NEW.md`, `VERSION` | Read in that order |
 | `LICENSE` | PolyForm Noncommercial 1.0.0 |

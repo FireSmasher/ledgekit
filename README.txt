@@ -1,1 +1,1 @@
-LedgeKit by Saulog Enterprises. Start here: open START-HERE.html (or tell Claude Code: "follow CLAUDE.md in this folder").
+LedgeKit by Saulog Enterprises. Mac only, needs a paid Claude plan (Pro or Max). Start here: README.md, or in Terminal: cd ~/Documents/Tools/LedgeKit && claude "set me up". Guide: START-HERE.html (online: https://firesmasher.github.io/ledgekit/).

@@ -1,15 +1,19 @@
-# LedgeKit: what to do when someone hands you this kit
+# LedgeKit: what to do when the owner opens Claude Code in this kit
 
-This folder is the LedgeKit installer kit, not a working Ledge. The installer makes the working Ledge
-at `~/Documents/Agents/Ledge` (or `$LEDGE_HOME`).
+This folder is the LedgeKit installer kit, not a working Ledge. The owner got it from GitHub
+(https://github.com/FireSmasher/ledgekit, by git clone or Download ZIP). The installer makes the
+working Ledge at `~/Documents/Agents/Ledge` (or `$LEDGE_HOME`).
 
 ## First contact: open the guide, then wait
+
+Whatever the first message is (the README tells people to start with `claude "set me up"`), do this:
 
 1. Run `open START-HERE.html` from this folder (the kit root). Nothing else first.
 2. Tell the owner, in no more than four plain lines:
    - the guide is open in their browser,
    - the Welcome page of the guide has one setup prompt with a Copy button,
-   - they paste it here and you do the rest, asking them only what a document cannot answer.
+   - they paste it here and you do the rest, asking them only what a document cannot answer,
+   - if the browser did not open, the same guide is at https://firesmasher.github.io/ledgekit/ .
 3. Wait for their message. Do not install anything before it.
 
 ## When the owner pastes the setup prompt

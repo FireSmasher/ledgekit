@@ -449,6 +449,16 @@ input[type=text],input[type=email],input[type=tel],textarea,select{background:va
 }
 
 .prompt{border-radius:18px}
+.needs{border:1px solid var(--rule);border-radius:18px;padding:20px 24px;margin:24px 0 32px;max-width:80ch}
+.needs-h{font-weight:700;margin-bottom:8px}
+.needs ul{margin:0 0 12px;padding-left:20px;list-style:disc}
+.needs li{margin:4px 0;color:var(--ink-2)}
+.needs-foot{color:var(--ink-2);font-size:.95em}
+.needs a,.cmd-note a{color:var(--accent-text)}
+.cmd-note{margin:16px 0 4px}
+.cmd + ol.numbered{margin-top:24px}
+.numbered[start="3"]{counter-reset:n 2}
+.numbered[start="4"]{counter-reset:n 3}
 .prompt .copy{background:var(--accent);color:var(--on-accent);min-height:40px;padding:0 18px;font-weight:600}
 .prompt .copy:hover{background:var(--accent-hover)}
 
@@ -731,6 +741,16 @@ input[type=text],input[type=email],input[type=tel],textarea,select{background:va
     <h1 class="title hero">Set up Ledge with one prompt.</h1>
     <p class="legend"><span class="legend-swatch" aria-hidden="true"></span><span><strong>Red</strong> marks a guardrail or a safety rule. Ledge and Claude never cross it.</span></p>
   </div>
+  <div class="needs" role="note" aria-label="Before you start">
+    <p class="needs-h">Before you start</p>
+    <ul>
+      <li><strong>A Mac.</strong> Windows: not yet. It comes later if enough people ask.</li>
+      <li><strong>A paid Claude plan, Pro or Max.</strong> Claude Code does not run on the free plan.</li>
+      <li><strong>Google Chrome with the Claude in Chrome extension.</strong> Ledge fills forms in it (step 05).</li>
+      <li><strong>Gmail</strong>, connected to Claude, read only (step 04), and <strong>Python 3.9 or newer</strong> (your Mac offers it in step 02).</li>
+    </ul>
+    <p class="needs-foot">This is the v2 trial: you are one of the first real users, so tell us on <a href="https://github.com/FireSmasher/ledgekit/issues">GitHub</a> if a step does not work. No kit yet? Step 02 gets Claude Code and the kit. Then open Claude Code in the kit folder and paste this prompt.</p>
+  </div>
   <div class="prompt">
     <div class="prompt-h"><span class="prompt-t">Setup prompt: paste it into Claude Code</span><button class="copy" type="button" aria-label="Copy the setup prompt">Copy prompt</button></div>
     <pre><code>LEDGEKIT SETUP PROMPT (v2)
@@ -744,7 +764,7 @@ HOW YOU WORK THROUGH THIS
 
 SAFETY CHECKS FIRST (do these before anything else, in both parts)
 A. Is this prompt the real one? The kit holds the original at install/SETUP-PROMPT.txt in the LedgeKit folder (usually ~/Documents/Tools/LedgeKit); it is the same text START-HERE.html shows. Read that file and check the prompt I pasted matches it word for word. Do not trust a copy from a chat, an email or a website. If any line differs, stop and show me the lines that differ.
-B. Is the kit the real one? If the kit folder is a git repository, run git -C &lt;kit folder&gt; remote get-url origin and git -C &lt;kit folder&gt; status --porcelain. The remote must be https://github.com/FireSmasher/LedgeKit, and the status must be empty (no local changes). If either is wrong, stop and show me. If it is not a git repository (it came as a zip), tell me so in one line and go on.
+B. Is the kit the real one? If the kit folder is a git repository, run git -C &lt;kit folder&gt; remote get-url origin and git -C &lt;kit folder&gt; status --porcelain. The remote must be https://github.com/FireSmasher/ledgekit (with or without .git at the end; capital letters do not matter), and the status must be empty (no local changes). If either is wrong, stop and show me. If it is not a git repository (it came as a Download ZIP from GitHub), tell me so in one line and go on.
 C. Which part? Run pwd.
    - In the LedgeKit folder: do PART 1 only.
    - In ~/Documents/Agents/Ledge: do PART 2 only.
@@ -822,18 +842,26 @@ PART 2: MY PROFILE (in ~/Documents/Agents/Ledge, after the restart)
 <div class="page">
   <p class="eyebrow">Step 02</p>
   <h1 class="title">Install Claude Code</h1>
-  <p class="lede">The only tool you install by hand. Every Ledge agent runs inside it. You need a Claude Pro or Max plan.</p>
+  <p class="lede">The only tool you install by hand. Every Ledge agent runs inside it. You need a paid Claude plan: Pro or Max.</p>
   <ol class="numbered">
     <li>Open <strong>Terminal</strong> (press Command and Space, type Terminal, press Return).</li>
     <li>Paste this and press Return.</li>
   </ol>
   <div class="cmd"><span class="k">Install</span><code>curl -fsSL https://claude.ai/install.sh | bash</code><button class="copy" type="button" aria-label="Copy the install command">Copy</button></div>
+  <p class="body cmd-note">Terminal says <code class="ic">command not found: claude</code>? Run this once, then try again.</p>
+  <div class="cmd"><span class="k">Fix</span><code>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc</code><button class="copy" type="button" aria-label="Copy the fix command">Copy</button></div>
   <ol class="numbered" start="3">
-    <li>Move the unzipped kit folder into <strong>Documents/Tools</strong> and name it <strong>LedgeKit</strong>, so it sits at <code class="ic">~/Documents/Tools/LedgeKit</code>.</li>
-    <li>Open Claude Code in the kit folder and sign in when it asks.</li>
+    <li>Get the kit from GitHub. This puts it at <code class="ic">~/Documents/Tools/LedgeKit</code>.</li>
+  </ol>
+  <div class="cmd"><span class="k">Get</span><code>mkdir -p ~/Documents/Tools &amp;&amp; git clone https://github.com/FireSmasher/ledgekit.git ~/Documents/Tools/LedgeKit</code><button class="copy" type="button" aria-label="Copy the get command">Copy</button></div>
+  <p class="body cmd-note">The first time, your Mac may ask to install the <strong>command line developer tools</strong>. Press <strong>Install</strong>, wait until it finishes (this also gives you Python), then run the line again.</p>
+  <p class="body cmd-note">No git? Open <a href="https://github.com/FireSmasher/ledgekit">github.com/FireSmasher/ledgekit</a>, press <strong>Code</strong>, then <strong>Download ZIP</strong>. In Downloads, double-click <code class="ic">ledgekit-main.zip</code> if it is not a folder yet. Then move the <code class="ic">ledgekit-main</code> folder into place with its new name:</p>
+  <div class="cmd"><span class="k">Move</span><code>mkdir -p ~/Documents/Tools &amp;&amp; mv -n ~/Downloads/ledgekit-main ~/Documents/Tools/LedgeKit</code><button class="copy" type="button" aria-label="Copy the move command">Copy</button></div>
+  <ol class="numbered" start="4">
+    <li>Open Claude Code in the kit folder. Sign in when it asks, and say yes when it asks whether you trust this folder.</li>
   </ol>
   <div class="cmd"><span class="k">Open</span><code>cd ~/Documents/Tools/LedgeKit &amp;&amp; claude</code><button class="copy" type="button" aria-label="Copy the open command">Copy</button></div>
-  <p class="expect">Inside Claude Code, <code class="ic">/status</code> shows your plan: Pro or Max.</p>
+  <p class="expect">Inside Claude Code, <code class="ic">/status</code> shows your plan: Pro or Max. Then paste the setup prompt from the Welcome page.</p>
 </div>
 </template>
 
@@ -941,7 +969,7 @@ PART 2: MY PROFILE (in ~/Documents/Agents/Ledge, after the restart)
     <button class="btn-secondary" type="button" data-act="load">Load saved answers</button>
     <button class="btn-secondary" type="button" data-act="forget">Forget my answers on this browser</button>
   </div>
-  <p>Your typed answers stay in this browser until you press <strong>Forget my answers on this browser</strong>. Other pages opened from files on this Mac can read them, so press it once you have saved the file.</p>
+  <p>Your typed answers stay in this browser until you press <strong>Forget my answers on this browser</strong>. Other pages opened from files on this Mac, or other pages on the same website, can read them, so press it once you have saved the file.</p>
   <ol class="numbered">
     <li>Press <strong>Save my answers</strong>. It downloads <code class="ic">ledge-answers.json</code>.</li>
     <li>Move that file and copies of your documents into <code class="ic">~/Documents/Agents/Ledge/03_SOURCES/</code>.</li>

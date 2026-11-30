@@ -9,7 +9,7 @@ HOW YOU WORK THROUGH THIS
 
 SAFETY CHECKS FIRST (do these before anything else, in both parts)
 A. Is this prompt the real one? The kit holds the original at install/SETUP-PROMPT.txt in the LedgeKit folder (usually ~/Documents/Tools/LedgeKit); it is the same text START-HERE.html shows. Read that file and check the prompt I pasted matches it word for word. Do not trust a copy from a chat, an email or a website. If any line differs, stop and show me the lines that differ.
-B. Is the kit the real one? If the kit folder is a git repository, run git -C <kit folder> remote get-url origin and git -C <kit folder> status --porcelain. The remote must be https://github.com/FireSmasher/LedgeKit, and the status must be empty (no local changes). If either is wrong, stop and show me. If it is not a git repository (it came as a zip), tell me so in one line and go on.
+B. Is the kit the real one? If the kit folder is a git repository, run git -C <kit folder> remote get-url origin and git -C <kit folder> status --porcelain. The remote must be https://github.com/FireSmasher/ledgekit (with or without .git at the end; capital letters do not matter), and the status must be empty (no local changes). If either is wrong, stop and show me. If it is not a git repository (it came as a Download ZIP from GitHub), tell me so in one line and go on.
 C. Which part? Run pwd.
    - In the LedgeKit folder: do PART 1 only.
    - In ~/Documents/Agents/Ledge: do PART 2 only.

@@ -1,7 +1,11 @@
 # What is new in LedgeKit v2
 
-v2 is about one thing: getting from the zip to your first tailored CV fast, without losing any of
-the checks that make the CV good.
+New to LedgeKit? You can skip this page: start with "Get it" in `README.md`. This page is for people
+who ran v1, and lists what changed.
+
+v2 is about one thing: getting from the kit to your first tailored CV fast, without losing any of
+the checks that make the CV good. v2 is also the first version on GitHub, and the trial with its first
+real users.
 
 ## What changed
 
@@ -36,6 +40,11 @@ mode, the supervised ramp and the STOP kill switch.
 
 ## If you had v1: remove Jev and Laya
 
+Only for people who installed v1 (it came as a zip). New users: nothing here applies to you.
+If your v1 kit sits at `~/Documents/Tools/LedgeKit`, move it aside first
+(`mv -n ~/Documents/Tools/LedgeKit ~/Documents/Tools/LedgeKit-v1`), then get v2 from GitHub as
+`README.md` says. Your Ledge folder (`~/Documents/Agents/Ledge`) stays as it is.
+
 Run these in your own Terminal. They move things aside, they delete nothing.
 
 ```
@@ -52,7 +61,7 @@ Then:
 1. **Revoke your TypeSafe key** on TypeSafe's site, and cancel the plan if it renews, so you are not
    charged again.
 2. Open Keychain Access, search `ledgekit-jev-typesafe`, and move that item to the Trash.
-3. Run `bash install/install.sh` from the v2 folder. It adds the new floor guard. Then open
+3. Run `bash install/install.sh` from the v2 folder (`~/Documents/Tools/LedgeKit`). It adds the new floor guard. Then open
    `~/.claude/settings.json` and take out the three entries whose command names `jevlite`
    (a dated backup sits next to the file).
 4. In `00_ME/ledge.config.json`, the `jev` block and `models.local_first_pass` are no longer read. You

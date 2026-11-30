@@ -6,17 +6,34 @@ changes your Claude Code settings, which the guards rightly refuse to let an age
 
 ## 1. What you need
 
+Mac only for now (Windows comes later only if many people ask). You need a **paid** Claude plan, Pro
+or Max: Claude Code does not run on the free plan. This is the v2 trial, so tell us on GitHub if a
+step does not work.
+
 | Thing | Check it works |
 |---|---|
 | A Mac (Apple chip or Intel) | |
 | Claude Code, signed in with a Pro or Max plan | `claude --version` |
-| Python 3.9 or newer | `python3 --version`. Missing? `xcode-select --install` |
+| Python 3.9 or newer, and git | `python3 --version` and `git --version`. Missing? `xcode-select --install` |
 | Google Chrome with the Claude in Chrome extension, connected | in Claude Code: `/chrome` |
 | The Gmail connector, on the account you apply from | on claude.ai: Settings, Connectors, Gmail. Then in Claude Code: `/mcp` lists it |
 
 The CV engine's three Python packages (fpdf2, pdfplumber, pypdfium2) are offered by the installer.
 
-## 2. Install
+## 2. Get the kit, then install
+
+Get the kit from GitHub into `~/Documents/Tools/LedgeKit`:
+
+```
+mkdir -p ~/Documents/Tools && git clone https://github.com/FireSmasher/ledgekit.git ~/Documents/Tools/LedgeKit
+```
+
+No git? On https://github.com/FireSmasher/ledgekit press **Code**, then **Download ZIP**, double-click
+the zip in Downloads if it is not a folder yet, then
+`mkdir -p ~/Documents/Tools && mv -n ~/Downloads/ledgekit-main ~/Documents/Tools/LedgeKit`.
+
+The easy way from here: `cd ~/Documents/Tools/LedgeKit && claude "set me up"` and paste the setup
+prompt from the guide. Claude runs the installer for you. The plain way is this:
 
 ```
 cd ~/Documents/Tools/LedgeKit
