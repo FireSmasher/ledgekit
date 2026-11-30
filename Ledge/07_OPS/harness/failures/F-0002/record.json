@@ -1,0 +1,22 @@
+{
+  "id": "F-0002",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "register",
+  "target": "slop",
+  "expected_verdict": "Rejected",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "text": "Dear Sam,\n\nI hope this finds you well. I would like to express my interest in the analyst role."
+  },
+  "why_it_should_be_rejected": "Register phrases on the Avoid line: a pleasantry opening and 'express my interest'.",
+  "reason_must_mention": [
+    "REGISTER"
+  ],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

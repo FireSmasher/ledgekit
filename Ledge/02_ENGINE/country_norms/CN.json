@@ -1,0 +1,85 @@
+{
+  "country_code": "CN",
+  "country_name": "China (mainland)",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "Resume",
+  "cv_language": {
+    "expected": ["zh", "en"],
+    "english_ok": "by_employer",
+    "rule": "Chinese for domestic and state-owned employers. English, or a bilingual resume, for foreign firms and firms whose working language is English. Keep both versions ready. Only build a Chinese resume if facts.json shows the owner can work in Chinese.",
+    "spelling": "Follow the posting"
+  },
+  "length": {"max_pages": 2, "max_pages_early_career": 1, "preferred_pages": 1, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "optional",
+  "date_of_birth": "optional",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "never",
+  "gender": "omit",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "education", "experience", "leadership", "skills", "languages", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "omit",
+  "attachments_expected": [],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "never",
+    "framing": "gross per month before tax, and say how many monthly payments a year (for example 13 or 14)",
+    "period": "month",
+    "currency": "CNY",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "optional", "max_pages": 1, "words_max": 350, "tone": "formal", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "include",
+    "local_scale": "GPA out of 4.0 or 5.0, or a percentage out of 100; class ranking is common",
+    "filter_line": "For entry-level roles, state GPA or ranking unless it is low",
+    "rule": "Print the GPA exactly as the transcript shows it, with its scale. Never convert it."
+  },
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Beisen", "Moka", "Workday (foreign firms)"],
+  "screening_notes": "Campus recruitment (xiaozhao) runs on a calendar: autumn applications usually close between October and December. Online application forms (wangshen) and written tests (bishi) come before interviews. State-owned employers often ask for political status on the form; Ledge never prints it unless the owner adds it to facts.json. Check the official English or Chinese name of every school before printing it.",
+  "silent_rejection_risk": "Applying to a domestic employer with an English-only resume, or a Chinese resume with no photo where the form expects one.",
+  "variants": [
+    {
+      "when": {"cv_language": "zh"},
+      "overrides": {
+        "document_name": "Jianli (resume)",
+        "photo": "include",
+        "date_of_birth": "include",
+        "gender": "optional",
+        "date_format": "YYYY.MM",
+        "cover_letter": {"habit": "only_if_asked", "max_pages": 1, "words_max": 350, "tone": "formal", "date_and_place": false, "selection_criteria": false}
+      },
+      "note": "Chinese-language resume: a formal ID-style photo and date of birth are standard in the personal block. Gender is commonly printed but employers may not set gender conditions, so it stays the owner's choice."
+    },
+    {
+      "when": {"seniority": "experienced"},
+      "overrides": {"section_order": ["contact", "experience", "education", "leadership", "skills", "languages", "interests"]},
+      "note": "Put work experience before education when it is the stronger part."
+    }
+  ],
+  "changing": [
+    {"field": "gender", "direction": "Since 2019 employers may not limit jobs by gender or ask women about marriage and childbearing", "source": "MOHRSS and eight other departments, Notice on further regulating recruitment to promote women's employment (2019)"}
+  ],
+  "contested": [
+    {"field": "photo", "positions": ["University guides: a professional headshot is standard on a Chinese resume", "Same guides: optional for foreign firms, decided by company and job"], "chosen": "include on a Chinese resume, optional on an English one", "why": "The habit splits by resume language, not by country."},
+    {"field": "gender", "positions": ["Chinese resume templates list gender in the personal block", "The 2019 notice bars gender conditions in hiring"], "chosen": "omit on English, optional on Chinese", "why": "Leaving it out cannot hurt."},
+    {"field": "salary", "positions": ["No official source read on how pay is quoted"], "chosen": "monthly gross with the number of payments a year", "why": "Unverified. ATLAS confirms on the next refresh."},
+    {"field": "references", "positions": ["No source read on referees in China"], "chosen": "omit", "why": "Unverified. Neither university guide lists a referee section."}
+  ],
+  "sources": [
+    {"title": "Johns Hopkins Carey Business School, Resume Guide for China", "url": "https://carey.jhu.edu/sites/default/files/2019-09/Resume%20template%20for%20China.pdf", "accessed": "2026-11-27", "supports": ["paper", "length", "section_order", "photo", "date_of_birth", "grades", "hobbies", "variants", "screening_notes"], "quality": "university", "quote": "Make sure to use A4 as the paper size for Chinese resumes. 1 page resume is the most common format. ... Personal Information, Education, Work Experience, Extracurricular Involvement ... Date of Birth. Professional Headshot ... Political Status: Required for state-owned firms, optional for foreign companies ... Indicate your GPA as shown on the transcript."},
+    {"title": "Rutgers Business School, Career resources for positions in China", "url": "https://myrbs.business.rutgers.edu/sites/default/files/uploads/mfina-students/career-resources-china.pdf", "accessed": "2026-11-27", "supports": ["cv_language", "length", "photo", "grades", "screening_notes"], "quality": "university", "quote": "1 page, at most 2 ... keep both Chinese and English versions; if the company works in English, send a bilingual resume ... formal ID photo, optional depending on company and job ... campus recruitment deadlines fall between October and December (translated)."},
+    {"title": "MOHRSS and eight other departments, Notice on further regulating recruitment to promote women's employment (2019)", "url": "https://www.chinalawtranslate.com/notice-on-further-regulating-recruitment-to-promote-equal-employment-of-women/", "accessed": "2026-11-27", "supports": ["marital_status", "gender", "changing"], "quality": "official", "quote": "Employers may not limit by gender or give gender preference, may not ask women about marriage and childbearing, and may not use pregnancy tests in pre-employment checks (translated from the official notice, issued 18 February 2019)."}
+  ]
+}

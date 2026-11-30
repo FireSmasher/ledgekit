@@ -1,0 +1,22 @@
+{
+  "id": "F-0003",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "register",
+  "target": "slop",
+  "expected_verdict": "Rejected",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "text": "Your team's launch was great!! Could we talk next week?"
+  },
+  "why_it_should_be_rejected": "Doubled punctuation is never allowed, whatever the single-mark limits say.",
+  "reason_must_mention": [
+    "doubled punctuation"
+  ],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

@@ -1,0 +1,204 @@
+# Public ATS job boards for the 11 country guides in this folder. Each slug answered its public JSON API on verified_on.
+# Public APIs: boards-api.greenhouse.io/v1/boards/<slug>/jobs, api.lever.co/v0/postings/<slug>, api.ashbyhq.com/posting-api/job-board/<slug>.
+# cc lists the countries a board posts in (UK here means Great Britain; the norms file is GB.json). SCOUT sweeps the rows whose cc is in a track's countries.
+# A board in this list is a public company job board, not a recommendation. Add your own rows in the same 5 columns; ATLAS re-checks verified_on monthly.
+# ats	slug	company	cc	verified_on
+ashby	1password	1Password	CA	2026-11-25
+ashby	airtasker	Airtasker	AU	2026-11-25
+ashby	airwallex	Airwallex	SG,HK,AU,CN	2026-11-25
+ashby	alan	Alan	FR	2026-11-25
+ashby	alephalpha	Aleph Alpha	DE	2026-11-25
+ashby	alma	Alma	FR	2026-11-25
+ashby	babbel	Babbel	DE	2026-11-25
+ashby	backmarket	Back Market	FR	2026-11-25
+ashby	benevity	Benevity	CA	2026-11-25
+ashby	billie	Billie	DE	2026-11-25
+ashby	black-forest-labs	Black Forest Labs	DE	2026-11-25
+ashby	buena	Buena	DE	2026-11-25
+ashby	bynder	Bynder	NL	2026-11-25
+ashby	clearco	Clearco	CA	2026-11-25
+ashby	cognition	Cognition	US	2026-11-25
+ashby	cohere	Cohere	SG,CA,UK	2026-11-25
+ashby	cosuno	Cosuno	DE	2026-11-25
+ashby	cursor	Cursor / Anysphere	SG	2026-11-25
+ashby	decagon	Decagon	US,UK	2026-11-25
+ashby	deepl	DeepL	DE,NL	2026-11-25
+ashby	deepsetai	deepset	DE	2026-11-25
+ashby	doctolib	Doctolib	FR,DE	2026-11-25
+ashby	dust	Dust	FR	2026-11-25
+ashby	elevenlabs	ElevenLabs	SG,UK,IE,NL	2026-11-25
+ashby	enpal	Enpal	DE	2026-11-25
+ashby	faculty	Faculty	UK	2026-11-25
+ashby	float	Float	CA	2026-11-25
+ashby	forto	Forto	DE	2026-11-25
+ashby	getyourguide	GetYourGuide	DE	2026-11-25
+ashby	granola	Granola	UK	2026-11-25
+ashby	harvey	Harvey	SG,US,UK,IE	2026-11-25
+ashby	hcompany	H Company	FR	2026-11-25
+ashby	hopper	Hopper	CA	2026-11-25
+ashby	jobber	Jobber	CA	2026-11-25
+ashby	knowunity	Knowunity	DE	2026-11-25
+ashby	langdock	Langdock	DE	2026-11-25
+ashby	ledger	Ledger	FR	2026-11-25
+ashby	legora	Legora	UK	2026-11-25
+ashby	lemlist	lemlist	FR	2026-11-25
+ashby	lightspeedhq	Lightspeed Commerce	CA,NL	2026-11-25
+ashby	lorikeet	Lorikeet	AU	2026-11-25
+ashby	lovable	Lovable	UK	2026-11-25
+ashby	mercor	Mercor	US	2026-11-25
+ashby	mistral.ai	Mistral AI	FR	2026-11-25
+ashby	mollie	Mollie	NL	2026-11-25
+ashby	multiverse	Multiverse	UK	2026-11-25
+ashby	n8n	n8n	DE,NL	2026-11-25
+ashby	nabla	Nabla	FR	2026-11-25
+ashby	neofinancial	Neo Financial	CA	2026-11-25
+ashby	notion	Notion	SG,US	2026-11-25
+ashby	openai	OpenAI	SG,US,UK,AU,IE	2026-11-25
+ashby	owkin	Owkin	FR	2026-11-25
+ashby	parloa	Parloa	DE	2026-11-25
+ashby	pennylane	Pennylane	FR	2026-11-25
+ashby	perplexity	Perplexity	US,UK,IE	2026-11-25
+ashby	photoroom	Photoroom	FR	2026-11-25
+ashby	plaud	Plaud	CN	2026-11-25
+ashby	pliant	Pliant	DE	2026-11-25
+ashby	polarsteps	Polarsteps	NL	2026-11-25
+ashby	prosus	Prosus	NL	2026-11-25
+ashby	qonto	Qonto	FR,DE	2026-11-25
+ashby	quantexa	Quantexa	UK	2026-11-25
+ashby	ramp	Ramp	US,CA	2026-11-25
+ashby	relevanceai	Relevance AI	AU	2026-11-25
+ashby	replit	Replit	US	2026-11-25
+ashby	sierra	Sierra	SG,US,UK	2026-11-25
+ashby	snowflake	Snowflake	SG	2026-11-25
+ashby	synthesia	Synthesia	UK,IE	2026-11-25
+ashby	tacto	Tacto	DE	2026-11-25
+ashby	toogoodtogo	Too Good To Go	NL	2026-11-25
+ashby	trulioo	Trulioo	CA	2026-11-25
+ashby	upvest	Upvest	DE	2026-11-25
+ashby	voodoo	Voodoo	FR	2026-11-25
+ashby	wayflyer	Wayflyer	IE	2026-11-25
+ashby	wayve	Wayve	UK	2026-11-25
+ashby	wealthsimple	Wealthsimple	CA	2026-11-25
+ashby	workhuman	Workhuman	IE	2026-11-25
+ashby	xero	Xero	AU	2026-11-25
+ashby	zip	Zip Co	AU	2026-11-25
+greenhouse	adyen	Adyen	NL	2026-11-25
+greenhouse	affirm	Affirm	US,CA	2026-11-25
+greenhouse	agoda	Agoda	SG,CN	2026-11-25
+greenhouse	airbnb	Airbnb	FR,CN	2026-11-25
+greenhouse	anthropic	Anthropic	SG,US,UK,AU,IE	2026-11-25
+greenhouse	appier	Appier	HK	2026-11-25
+greenhouse	applovin	AppLovin	SG	2026-11-25
+greenhouse	artefact	Artefact	FR	2026-11-25
+greenhouse	asana	Asana	US	2026-11-25
+greenhouse	binance	Binance	SG,HK	2026-11-25
+greenhouse	bitgo	BitGo	HK	2026-11-25
+greenhouse	brex	Brex	US,CA	2026-11-25
+greenhouse	buildkite	Buildkite	AU	2026-11-25
+greenhouse	bybit	Bybit	HK	2026-11-25
+greenhouse	catawiki	Catawiki	NL	2026-11-25
+greenhouse	celonis	Celonis	DE,NL	2026-11-25
+greenhouse	chime	Chime	US	2026-11-25
+greenhouse	cloudflare	Cloudflare	SG	2026-11-25
+greenhouse	coinbase	Coinbase	SG,US,IE	2026-11-25
+greenhouse	contentful	Contentful	DE	2026-11-25
+greenhouse	cultureamp	Culture Amp	AU	2026-11-25
+greenhouse	d2l	D2L	CA	2026-11-25
+greenhouse	databricks	Databricks	SG,US,CA,UK,AU,CN,IE,NL	2026-11-25
+greenhouse	datadog	Datadog	SG,US,UK,FR,IE,NL	2026-11-25
+greenhouse	dataiku	Dataiku	FR	2026-11-25
+greenhouse	deliveroo	Deliveroo	UK	2026-11-25
+greenhouse	dept	DEPT	NL	2026-11-25
+greenhouse	dropbox	Dropbox	IE	2026-11-25
+greenhouse	ebury	Ebury	NL	2026-11-25
+greenhouse	elastic	Elastic	SG,CA,IE,NL	2026-11-25
+greenhouse	faire	Faire	CA	2026-11-25
+greenhouse	figma	Figma	SG,US	2026-11-25
+greenhouse	fireblocks	Fireblocks	HK	2026-11-25
+greenhouse	flexport	Flexport	US,CN	2026-11-25
+greenhouse	flipdish	Flipdish	IE	2026-11-25
+greenhouse	flowdesk	Flowdesk	FR	2026-11-25
+greenhouse	flowtraders	Flow Traders	HK,NL	2026-11-25
+greenhouse	fourthline	Fourthline	NL	2026-11-25
+greenhouse	galaxydigitalservices	Galaxy Digital	HK	2026-11-25
+greenhouse	gemini	Gemini	SG	2026-11-25
+greenhouse	gitlab	GitLab	SG,IE,NL	2026-11-25
+greenhouse	gocardless	GoCardless	UK	2026-11-25
+greenhouse	grover	Grover	DE	2026-11-25
+greenhouse	gusto	Gusto	US	2026-11-25
+greenhouse	hellofresh	HelloFresh	UK,DE,NL	2026-11-25
+greenhouse	helsing	Helsing	FR,DE	2026-11-25
+greenhouse	hubspotjobs	HubSpot	IE	2026-11-25
+greenhouse	imc	IMC Trading	HK,UK,NL	2026-11-25
+greenhouse	instacart	Instacart	CA	2026-11-25
+greenhouse	intercom	Intercom	IE	2026-11-25
+greenhouse	isaraerospace	Isar Aerospace	DE	2026-11-25
+greenhouse	isomorphiclabs	Isomorphic Labs	UK	2026-11-25
+greenhouse	janestreet	Jane Street	HK,UK	2026-11-25
+greenhouse	jumptrading	Jump Trading	SG,HK	2026-11-25
+greenhouse	lyft	Lyft	CA	2026-11-25
+greenhouse	mirakl	Mirakl	FR	2026-11-25
+greenhouse	moloco	Moloco	SG	2026-11-25
+greenhouse	mongodb	MongoDB	SG,HK,US,CA,CN,IE	2026-11-25
+greenhouse	monzo	Monzo	UK	2026-11-25
+greenhouse	moonfare	Moonfare	DE	2026-11-25
+greenhouse	n26	N26	DE	2026-11-25
+greenhouse	nebius	Nebius	NL	2026-11-25
+greenhouse	octopusdeploy	Octopus Deploy	AU	2026-11-25
+greenhouse	okta	Okta	SG,CA,IE	2026-11-25
+greenhouse	okx	OKX	SG,HK	2026-11-25
+greenhouse	pinterest	Pinterest	US,CA,IE	2026-11-25
+greenhouse	point72	Point72	HK,US	2026-11-25
+greenhouse	prospa	Prospa	AU	2026-11-25
+greenhouse	quantium	Quantium	AU	2026-11-25
+greenhouse	questrade	Questrade	CA	2026-11-25
+greenhouse	raisin	Raisin	DE	2026-11-25
+greenhouse	ripple	Ripple	SG	2026-11-25
+greenhouse	robinhood	Robinhood	US	2026-11-25
+greenhouse	rubrik	Rubrik	SG	2026-11-25
+greenhouse	samsara	Samsara	CA	2026-11-25
+greenhouse	scaleai	Scale AI	US,UK	2026-11-25
+greenhouse	squarepointcapital	Squarepoint Capital	SG	2026-11-25
+greenhouse	squarespace	Squarespace	IE	2026-11-25
+greenhouse	staffbase	Staffbase	DE	2026-11-25
+greenhouse	stripe	Stripe	SG,US,CA,UK,DE,AU,IE	2026-11-25
+greenhouse	sumup	SumUp	DE	2026-11-25
+greenhouse	tenstorrent	Tenstorrent	CA	2026-11-25
+greenhouse	thirdbridge	Third Bridge	UK	2026-11-25
+greenhouse	thunes	Thunes	SG	2026-11-25
+greenhouse	tide	Tide	UK	2026-11-25
+greenhouse	tines	Tines	IE	2026-11-25
+greenhouse	toast	Toast	IE	2026-11-25
+greenhouse	twilio	Twilio	SG,IE	2026-11-25
+greenhouse	virtu	Virtu Financial	HK	2026-11-25
+greenhouse	waymo	Waymo	US	2026-11-25
+greenhouse	wehrtyou	Hudson River Trading	SG	2026-11-25
+greenhouse	xendit	Xendit	SG,HK	2026-11-25
+lever	achievers	Achievers	CA	2026-11-25
+lever	agicap	Agicap	FR	2026-11-25
+lever	altaml	AltaML	CA	2026-11-25
+lever	animocabrands	Animoca Brands	HK	2026-11-25
+lever	brevo	Brevo	FR	2026-11-25
+lever	brighte	Brighte	AU	2026-11-25
+lever	contentsquare	Contentsquare	FR	2026-11-25
+lever	crypto	Crypto.com	SG,HK	2026-11-25
+lever	deputy	Deputy	AU	2026-11-25
+lever	ekimetrics	Ekimetrics	FR	2026-11-25
+lever	finn	FINN	DE	2026-11-25
+lever	immutable	Immutable	AU	2026-11-25
+lever	kpler	Kpler	FR	2026-11-25
+lever	lalamove	Lalamove	HK	2026-11-25
+lever	mable	Mable	AU	2026-11-25
+lever	malt	Malt	FR	2026-11-25
+lever	ninjavan	Ninja Van	SG,CN	2026-11-25
+lever	nium	Nium	SG	2026-11-25
+lever	palantir	Palantir	US,UK,FR	2026-11-25
+lever	pexa	PEXA	AU	2026-11-25
+lever	pigment	Pigment	FR	2026-11-25
+lever	pointclickcare	PointClickCare	CA	2026-11-25
+lever	spotify	Spotify	US	2026-11-25
+lever	swile	Swile	FR	2026-11-25
+lever	theodo	Theodo	FR	2026-11-25
+lever	waabi	Waabi	CA	2026-11-25
+lever	waveapps	Wave Financial	CA	2026-11-25
+lever	weride	WeRide	CN	2026-11-25

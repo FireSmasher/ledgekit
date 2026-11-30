@@ -1,0 +1,52 @@
+# LedgeKit private repo. This repo holds the blank kit only.
+# Your own Ledge lives OUTSIDE this repo, at LEDGE_HOME (start value ~/Documents/Agents/Ledge),
+# so your data never sits here. These lines are a second lock in case someone runs Ledge inside
+# the repo by mistake. Templates and examples (facts.example.json, ledge.config.example.json,
+# the blank 01_PROFILE files) stay in the repo.
+
+# your answers, settings and facts
+ledge-answers.json
+**/ledge-answers*.json
+Ledge/00_ME/ledge.config.json
+Ledge/00_ME/ONBOARDING-DRAFT.json
+Ledge/00_ME/*.tmp-*
+Ledge/01_PROFILE/facts.json
+Ledge/01_PROFILE/photo/
+Ledge/01_PROFILE/*.private.md
+
+# your documents, record and output
+Ledge/03_SOURCES/
+Ledge/04_RECORD/submit_log.jsonl
+Ledge/04_RECORD/*.jsonl
+Ledge/04_RECORD/dossiers/
+Ledge/05_OUTPUT/*
+!Ledge/05_OUTPUT/README.md
+Ledge/06_RESEARCH/postings/*
+!Ledge/06_RESEARCH/postings/README.md
+Ledge/06_RESEARCH/companies/*
+!Ledge/06_RESEARCH/companies/README.md
+Ledge/06_RESEARCH/people/*
+!Ledge/06_RESEARCH/people/README.md
+Ledge/06_RESEARCH/interviews/*
+!Ledge/06_RESEARCH/interviews/README.md
+Ledge/07_OPS/claims.jsonl
+Ledge/07_OPS/survivors/
+Ledge/09_LEARNING/audits/
+Ledge/_to_delete/
+Ledge/STOP
+
+# logs and run files
+*.log
+logs/
+Ledge/02_ENGINE/build_log.tsv
+**/RUNNING.lock*
+**/.run.lock
+**/*.lock
+
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store
+*.bak-*
+guide-progress.html
+FIELD-ID-CHANGES.txt

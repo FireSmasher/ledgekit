@@ -1,0 +1,22 @@
+{
+  "id": "F-0001",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "ai_tell",
+  "target": "slop",
+  "expected_verdict": "Rejected",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "text": "I leverage my network to find the right person at Example GmbH."
+  },
+  "why_it_should_be_rejected": "The bare verb 'leverage' once passed the code while the prose banned it. It is a tier 1 AI tell.",
+  "reason_must_mention": [
+    "AI TELL"
+  ],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

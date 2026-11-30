@@ -1,0 +1,69 @@
+{
+  "country_code": "AU",
+  "country_name": "Australia",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "Resume",
+  "cv_language": {"expected": ["en"], "english_ok": "yes", "rule": "English.", "spelling": "Australian English (British-style spelling: organise, programme, colour)"},
+  "length": {"max_pages": 3, "max_pages_early_career": 2, "preferred_pages": 2, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "never",
+  "date_of_birth": "never",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "never",
+  "gender": "never",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "skills", "experience", "education", "certifications", "references"],
+  "education_first_early_career": true,
+  "summary": "include",
+  "europass": "neutral",
+  "references": "name_referees",
+  "attachments_expected": ["A selection criteria statement or a pitch when the posting asks for one (mostly public sector and universities)"],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "if_asked",
+    "framing": "gross per year, and say whether the figure is base plus superannuation or the total package",
+    "period": "year",
+    "currency": "AUD",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 400, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "optional",
+    "local_scale": "HD (High Distinction), D, C (Credit), P (Pass), F; WAM out of 100; GPA out of 7",
+    "rule": "State the real grade and its own scale. Never claim an Australian WAM or GPA that no Australian body issued."
+  },
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf_or_docx", "max_file_mb": 2},
+  "ats_common": ["PageUp", "Workday", "SAP SuccessFactors", "Taleo"],
+  "screening_notes": "Public service and many university and large-organisation roles ask for a response to selection criteria or a one to two page pitch, often with a word limit, usually in STAR form. Detect 'selection criteria', 'statement of claims', 'pitch' or 'key capabilities' in the posting and treat it as a required extra document. Forms ask directly about the right to work in Australia.",
+  "silent_rejection_risk": "A selection criteria posting answered with a resume alone: unaddressed criteria score zero.",
+  "variants": [
+    {
+      "when": {"employer_type": "public"},
+      "overrides": {"cover_letter": {"habit": "expected", "max_pages": 2, "words_max": 1000, "tone": "formal", "date_and_place": false, "selection_criteria": true}},
+      "note": "Australian Public Service and state government: answer each criterion or write the pitch, and keep to the word or page limit the posting sets (it overrides these numbers when stricter)."
+    }
+  ],
+  "changing": [
+    {"field": "references", "direction": "'Available on request' and names without contact details are now accepted beside the full referee block", "source": "UNSW, Resume / C.V. Guide with Examples"},
+    {"field": "screening_notes", "direction": "The public service uses a short pitch more often in place of one answer per criterion", "source": "Australian Public Service Commission, Applying for an APS job: cracking the code"}
+  ],
+  "contested": [
+    {"field": "references", "positions": ["Workforce Australia and Youth Central: include contact details for two referees", "UNSW: 'available upon request', or names with contact details on request, are fine"], "chosen": "name_referees, only from facts.references with the referee's consent; with no consented referees the build prints 'Referees available on request'", "why": "Government guidance names referees; a referee is never printed without consent."},
+    {"field": "length", "positions": ["About two pages (Workforce Australia, UNSW)", "Three pages for long careers or research (UNSW)"], "chosen": "3 pages max, 2 for early career", "why": "Both sources fit; owner's style.cv_pages can make it stricter."}
+  ],
+  "sources": [
+    {"title": "Workforce Australia, Write a resume", "url": "https://www.workforceaustralia.gov.au/individuals/coaching/job-applications/resumes", "accessed": "2026-11-27", "supports": ["length", "section_order", "summary", "references", "hobbies", "education_first_early_career", "layout", "date_format"], "quality": "official", "quote": "Your resume should have sections for: your personal details, your skills, your work experience or employment history, your education history ... contact details for referees. Once complete, your resume should be about 2 pages long. ... If you have limited work experience, you can put your education details before your employment history. ... saved in a common format (like DOCX or PDF)."},
+    {"title": "UNSW, Resume / C.V. Guide with Examples", "url": "https://www.unsw.edu.au/content/dam/pdfs/employability/2023-04-employability/2023-04-employability-resources-resume-guide.pdf", "accessed": "2026-11-27", "supports": ["photo", "date_of_birth", "gender", "marital_status", "length", "references"], "quality": "university", "quote": "Resumes are commonly 2 pages in length ... Do not include your date of birth, gender, photo, or marital status ... Referees: Available upon request; or Provide Name, position, organisation ... Ensure you have sought permission from your referees."},
+    {"title": "Youth Central (Victorian Government), How to write a resume", "url": "https://www.youthcentral.vic.gov.au/jobs/resumes-and-cover-letters/how-write-resume", "accessed": "2026-11-27", "supports": ["references"], "quality": "official", "quote": "Your resume should list two people who can positively recommend you as an employee."},
+    {"title": "Australian Public Service Commission, Applying for an APS job: cracking the code", "url": "https://www.apsc.gov.au/working-aps/joining-aps/cracking-code/3-applying-aps-job-cracking-code", "accessed": "2026-11-27", "supports": ["variants", "screening_notes", "attachments_expected"], "quality": "snippet", "quote": "If a word or page limit is set, make sure you stick to it ... What if I'm asked for a 'pitch'? ... are they asking for a one or two page pitch or 1,000 word limit?"},
+    {"title": "Australian Human Rights Commission, quick guide to Australian discrimination laws", "url": "https://www.humanrights.gov.au/our-work/employers/quick-guide-australian-discrimination-laws", "accessed": "2026-08-17", "supports": ["photo", "date_of_birth", "gender", "marital_status", "nationality_line"], "quality": "old_note", "quote": "Age, sex, race and disability are protected attributes under federal law."},
+    {"title": "Ledge country playbook for Australia (internal research note)", "url": "10_PLAYBOOKS/country-norms/au.md", "accessed": "2026-08-17", "supports": ["salary", "grades", "work_permit_line", "address_detail", "europass", "cv_language", "cover_letter", "signature"], "quality": "old_note", "quote": "Salaries are quoted as an annual package; be clear whether a figure includes the superannuation guarantee."}
+  ]
+}

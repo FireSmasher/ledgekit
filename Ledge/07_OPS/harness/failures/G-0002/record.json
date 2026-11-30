@@ -1,0 +1,20 @@
+{
+  "id": "G-0002",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "golden",
+  "target": "slop",
+  "expected_verdict": "Approved",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "text": "Hi Sam, your post on the new warehouse layout is why I am writing. I spent last summer on a similar project for a wholesaler. Would a short call next week work for you?"
+  },
+  "why_it_should_be_approved": "A short, specific note with one small ask.",
+  "reason_must_mention": [],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

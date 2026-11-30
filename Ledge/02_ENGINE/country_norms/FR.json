@@ -1,0 +1,75 @@
+{
+  "country_code": "FR",
+  "country_name": "France",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {
+    "expected": ["fr", "en"],
+    "english_ok": "if_posting_in_english",
+    "rule": "Write in French for a French-language posting. English only when the posting is in English or says English is the working language. Only build a French CV if facts.json shows the owner can work in French.",
+    "spelling": "Follow the posting"
+  },
+  "length": {"max_pages": 2, "max_pages_early_career": 1, "preferred_pages": 1, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "optional",
+  "date_of_birth": "omit",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "omit",
+  "gender": "omit",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "target_title", "experience", "education", "languages", "skills", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "omit",
+  "attachments_expected": [],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "if_asked",
+    "framing": "gross per year (brut annuel), never the net monthly figure",
+    "period": "year",
+    "currency": "EUR",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 400, "tone": "formal", "date_and_place": true, "selection_criteria": false},
+  "signature": {"cv": "optional", "letter": "customary", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "include",
+    "local_scale": "0 to 20, 20 is best and almost never given; 10 is a pass, 12 assez bien, 14 bien, 16 and above tres bien",
+    "filter_line": "School and grande ecole names are a strong screening signal (unverified as a written rule)",
+    "rule": "Print a French grade as N/20 with the mention beside it when one was awarded. Never turn a /20 grade into a percentage or a GPA. A foreign grade keeps its own scale."
+  },
+  "hobbies": "include",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "SmartRecruiters", "Taleo", "Teamtailor", "Welcome to the Jungle"],
+  "screening_notes": "Large employers and graduate programmes recruit early and run online tests. The letter (lettre de motivation) carries real weight and must show knowledge of the company. Domestic roles strongly prefer French-language applications.",
+  "silent_rejection_risk": "An English application to a French-language posting, or a CV with no target job title under the name.",
+  "variants": [
+    {
+      "when": {"cv_language": "fr"},
+      "overrides": {"date_format": "MM/YYYY"},
+      "note": "A French-language CV usually writes dates as months and years in figures or short French month names (unverified which is more common). The rest of the base rules hold."
+    }
+  ],
+  "changing": [
+    {"field": "photo", "direction": "Declining: anonymous CV debate and anti-discrimination pressure move large employers away from photos", "source": "HelloWork, CV anonyme et discriminations a l'embauche 2025"},
+    {"field": "salary.history_question_legal", "direction": "The EU Pay Transparency Directive (2023/970) bars asking applicants about past pay once a country has written it into law. Unverified for France: ATLAS checks the French law first each week.", "source": "unverified"}
+  ],
+  "contested": [
+    {"field": "photo", "positions": ["Long standard in France and still common", "Declining, and a discrimination risk under the anonymity debate"], "chosen": "optional (leave it out unless the owner turns it on in facts.json)", "why": "Leaving it out cannot hurt; adding one is the riskier side."},
+    {"field": "date_of_birth", "positions": ["EURES France: age is optional in the personal block", "Labour code L1221-6: information asked of a candidate must have a direct and necessary link to the job"], "chosen": "omit", "why": "Age is not job information and leaving it out cannot hurt."},
+    {"field": "signature", "positions": ["EURES France: signature at the bottom right of the CV", "Most current French guidance: no signature needed on a CV"], "chosen": "optional", "why": "Neither side is a hard error; the build leaves it off unless the owner turns it on."}
+  ],
+  "sources": [
+    {"title": "EURES, Living and working conditions: France", "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-france_en", "accessed": "2026-11-27", "supports": ["length", "date_of_birth", "marital_status", "nationality_line", "section_order", "hobbies", "cover_letter", "signature", "cv_language"], "quality": "official", "quote": "A CV, which should be no more than two pages in length ... Marital status, age and nationality (if you are national from the European Economic Area) are optional. Title: State the desired position ... AN APPLICATION LETTER, which should be no more than one page in length."},
+    {"title": "Legifrance, Code du travail, Article L1221-6", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900845/", "accessed": "2026-11-27", "supports": ["date_of_birth", "marital_status", "gender", "photo"], "quality": "official", "quote": "Ces informations doivent presenter un lien direct et necessaire avec l'emploi propose ou avec l'evaluation des aptitudes professionnelles."},
+    {"title": "HelloWork, CV anonyme et discriminations a l'embauche 2025", "url": "https://www.hellowork.com/fr-fr/medias/cv-anonyme-discriminations-embauche-2025.html", "accessed": "2026-08-17", "supports": ["photo", "changing"], "quality": "old_note"},
+    {"title": "Erudera, French grading system", "url": "https://erudera.com/france/french-grading-system/", "accessed": "2026-08-17", "supports": ["grades"], "quality": "old_note", "quote": "10/20 is a pass, 12 assez bien, 14 bien, 16 and above tres bien."},
+    {"title": "Ledge country playbook for France (internal research note)", "url": "10_PLAYBOOKS/country-norms/fr.md", "accessed": "2026-08-17", "supports": ["references", "salary", "address_detail", "date_format", "europass", "summary", "work_permit_line", "screening_notes"], "quality": "old_note", "quote": "References: not a French convention on the CV. Salary: answer in gross annual euros (brut annuel)."}
+  ]
+}

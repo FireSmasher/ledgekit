@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ledgekit/country_norms/_schema.json",
+  "title": "CV and application norms for one country",
+  "description": "One file per country: 02_ENGINE/country_norms/<CC>.json, CC = ISO 3166-1 alpha-2 (GB, not UK). The engine reads it for the posting's country every time; cv_gate fails a CV that breaks it. Explained in install/COUNTRY-NORMS-SCHEMA.md. ledgecfg.country_norms() checks the top-level required list.",
+  "type": "object",
+  "required": [
+    "country_code", "country_name", "last_reviewed", "review_after_days", "status",
+    "document_name", "cv_language", "length", "paper", "photo", "date_of_birth",
+    "nationality_line", "work_permit_line", "marital_status", "gender", "address_detail",
+    "date_format", "section_order", "summary", "europass", "references", "salary",
+    "cover_letter", "signature", "grades", "hobbies", "layout", "sources"
+  ],
+  "$defs": {
+    "include_rule": {
+      "type": "string",
+      "enum": ["never", "omit", "optional", "include", "expected"],
+      "description": "never = harmful, cv_gate fails if present. omit = leave out, cv_gate fails if present. optional = owner's choice in facts. include = put it in when facts hold it. expected = cv_gate fails if missing."
+    },
+    "source": {
+      "type": "object",
+      "required": ["title", "url", "accessed", "supports"],
+      "properties": {
+        "title": {"type": "string"},
+        "url": {"type": "string"},
+        "accessed": {"type": "string", "format": "date"},
+        "supports": {"type": "array", "items": {"type": "string"}, "description": "field names this source backs"},
+        "quality": {"type": "string", "enum": ["official", "university", "recruiter", "snippet", "old_note"]},
+        "quote": {"type": "string"}
+      }
+    }
+  },
+  "properties": {
+    "country_code": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "country_name": {"type": "string"},
+    "last_reviewed": {"type": "string", "format": "date"},
+    "review_after_days": {"type": "integer", "minimum": 1, "default": 7},
+    "status": {"type": "string", "enum": ["verified", "partial", "stub"], "description": "stub = not researched; cv_gate fails every CV for this country until ATLAS fills it"},
+    "document_name": {"type": "string", "description": "CV, Resume, Lebenslauf, ..."},
+    "cv_language": {
+      "type": "object",
+      "required": ["expected", "english_ok"],
+      "properties": {
+        "expected": {"type": "array", "items": {"type": "string"}, "description": "ISO 639-1 codes, most expected first"},
+        "english_ok": {"type": "string", "enum": ["yes", "if_posting_in_english", "by_employer", "no"]},
+        "rule": {"type": "string", "description": "plain rule, e.g. write the CV in the language of the posting"},
+        "spelling": {"type": "string", "description": "e.g. British English, American English, follow the posting"}
+      }
+    },
+    "length": {
+      "type": "object",
+      "required": ["max_pages"],
+      "properties": {
+        "max_pages": {"type": "integer", "minimum": 1},
+        "max_pages_early_career": {"type": "integer", "minimum": 1},
+        "preferred_pages": {"type": "integer", "minimum": 1},
+        "full_pages_only": {"type": "boolean", "description": "true where 1.5 pages reads as unfinished"}
+      }
+    },
+    "paper": {"type": "string", "enum": ["A4", "Letter"]},
+    "photo": {"$ref": "#/$defs/include_rule"},
+    "date_of_birth": {"$ref": "#/$defs/include_rule"},
+    "nationality_line": {"type": "string", "enum": ["never", "omit", "with_permit_only", "include"]},
+    "work_permit_line": {"type": "string", "enum": ["omit", "form_only", "one_line_header", "expected"]},
+    "marital_status": {"$ref": "#/$defs/include_rule"},
+    "gender": {"$ref": "#/$defs/include_rule"},
+    "address_detail": {"type": "string", "enum": ["none", "city_country", "full"]},
+    "date_format": {"type": "string", "enum": ["MMM YYYY", "MMMM YYYY", "MM/YYYY", "MM.YYYY", "YYYY-MM", "YYYY.MM", "YYYY"]},
+    "section_order": {
+      "type": "array",
+      "items": {"type": "string", "enum": ["contact", "summary", "target_title", "education", "experience", "projects", "leadership", "skills", "languages", "certifications", "interests", "references", "signature"]},
+      "minItems": 3
+    },
+    "education_first_early_career": {"type": "boolean"},
+    "summary": {"$ref": "#/$defs/include_rule"},
+    "europass": {"type": "string", "enum": ["avoid", "neutral", "accepted", "common"]},
+    "references": {"type": "string", "enum": ["omit", "on_request", "name_referees", "attach_certificates"]},
+    "attachments_expected": {"type": "array", "items": {"type": "string"}, "description": "e.g. employer reference certificates, transcripts"},
+    "salary": {
+      "type": "object",
+      "required": ["on_cv", "on_form"],
+      "properties": {
+        "on_cv": {"type": "boolean"},
+        "on_form": {"type": "string", "enum": ["rare", "common", "mandatory"]},
+        "in_letter": {"type": "string", "enum": ["never", "if_asked", "expected"]},
+        "framing": {"type": "string", "description": "e.g. gross per year, gross per month, 13 monthly payments"},
+        "period": {"type": "string", "enum": ["year", "month", "hour"]},
+        "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+        "history_question_legal": {"type": ["boolean", "null"]}
+      }
+    },
+    "cover_letter": {
+      "type": "object",
+      "required": ["habit"],
+      "properties": {
+        "habit": {"type": "string", "enum": ["expected", "optional", "only_if_asked", "rare"]},
+        "max_pages": {"type": "integer", "minimum": 1},
+        "words_max": {"type": "integer", "minimum": 50},
+        "tone": {"type": "string", "enum": ["formal", "moderate", "informal"]},
+        "date_and_place": {"type": "boolean"},
+        "selection_criteria": {"type": "boolean", "description": "true where the letter must answer listed criteria one by one"}
+      }
+    },
+    "signature": {
+      "type": "object",
+      "required": ["cv", "letter"],
+      "properties": {
+        "cv": {"type": "string", "enum": ["no", "optional", "customary", "expected"]},
+        "letter": {"type": "string", "enum": ["no", "optional", "customary", "expected"]},
+        "date_and_place_on_cv": {"type": "boolean"}
+      }
+    },
+    "grades": {
+      "type": "object",
+      "required": ["show", "rule"],
+      "properties": {
+        "show": {"type": "string", "enum": ["omit", "optional", "include", "expected"]},
+        "local_scale": {"type": "string", "description": "e.g. 1.0 to 5.0 (1.0 best), First / 2:1 / 2:2, GPA out of 4.0"},
+        "filter_line": {"type": "string", "description": "a common cut-off, e.g. 2:1 or above"},
+        "rule": {"type": "string", "description": "always: state the real grade and its scale; never claim an equivalence no official body issued"},
+        "official_converter": {"type": "string"}
+      }
+    },
+    "hobbies": {"$ref": "#/$defs/include_rule"},
+    "layout": {
+      "type": "object",
+      "required": ["one_column"],
+      "properties": {
+        "one_column": {"const": true, "description": "standing rule everywhere: never a two-column CV"},
+        "no_tables_or_text_boxes": {"type": "boolean", "description": "true where parsers in common use drop text inside tables or text boxes"},
+        "font_pt_min": {"type": "number"},
+        "file_format": {"type": "string", "enum": ["pdf", "docx", "pdf_or_docx"]},
+        "max_file_mb": {"type": "number"}
+      }
+    },
+    "ats_common": {"type": "array", "items": {"type": "string"}},
+    "screening_notes": {"type": "string", "description": "tests, video interviews, assessment centres, graduate calendar"},
+    "silent_rejection_risk": {"type": "string", "description": "the one format mistake most likely to get a silent rejection here"},
+    "variants": {
+      "type": "array",
+      "description": "overrides that apply only in one case, e.g. a CV written in the local language, or one employer type",
+      "items": {
+        "type": "object",
+        "required": ["when", "overrides"],
+        "properties": {
+          "when": {"type": "object", "description": "keys: cv_language (ISO 639-1), employer_type (startup, corporate, public, academic), seniority (student, graduate, experienced)"},
+          "overrides": {"type": "object", "description": "any top-level fields of this schema, replacing the base values"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "changing": {
+      "type": "array",
+      "description": "norms that moved in the last few years: which field, which way it is moving, and the source",
+      "items": {
+        "type": "object",
+        "required": ["field", "direction"],
+        "properties": {
+          "field": {"type": "string"},
+          "direction": {"type": "string"},
+          "source": {"type": "string", "description": "a title from sources[]"}
+        }
+      }
+    },
+    "contested": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field", "positions", "chosen", "why"],
+        "properties": {
+          "field": {"type": "string"},
+          "positions": {"type": "array", "items": {"type": "string"}},
+          "chosen": {"type": "string"},
+          "why": {"type": "string"}
+        }
+      }
+    },
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}}
+  }
+}

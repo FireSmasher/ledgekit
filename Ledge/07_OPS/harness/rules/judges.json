@@ -1,0 +1,5 @@
+{
+  "voice": "claude:sonnet",
+  "structure": "claude:sonnet",
+  "note": "Which backend each model eval uses: claude:<model> runs headless claude -p on the owner's plan, ollama:<model> asks a local Ollama on 127.0.0.1:11434, mock is for tests only. Changing a line changes that eval's fingerprint and disarms it until it is recalibrated. Set from calibration, never from preference."
+}

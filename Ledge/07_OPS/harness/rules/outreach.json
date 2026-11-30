@@ -1,0 +1,48 @@
+{
+  "version": "outreach_rules.v1",
+  "owners": {
+    "why this file exists": "Only rules that outreach prose states and no script enforces. Vocabulary that also applies to CVs and letters belongs in 02_ENGINE/voice_check.py or in facts.json banned, never here.",
+    "register_phrases, banned_contractions, flag_phrases, flag_regex": "10_PLAYBOOKS/outreach.md, REGISTER",
+    "greetings, signoff, subject, length, exclamation and question marks, ALL CAPS": "10_PLAYBOOKS/human-voice.md and 08_AGENTS/TRACE/PROMPT.md, Draft",
+    "hooks": "10_PLAYBOOKS/outreach.md, THE HOOKS. Each key is one hook the owner can truthfully use; the patterns say how the body shows it. EXAMPLE values below: replace them with your own.",
+    "signoff": "{owner_name} is filled from 01_PROFILE/facts.json identity.cv_name. Add a second line (your title or school) if you sign that way.",
+    "source_line": "Cold first contact by email or InMail ends with one line saying where the address was found and offering to delete it (GDPR article 14 style disclosure). Set required to false only if no such rule applies where you and the recipient are."
+  },
+  "greetings": {
+    "email": {"named": ["Dear {name},", "Hello {name},"], "unnamed": ["Hello,"], "own_line": true},
+    "inmail": {"named": ["Dear {name},", "Hello {name},"], "unnamed": ["Hello,"], "own_line": true},
+    "linkedin_message": {"named": ["Hi {name},", "Hello {name},"], "unnamed": ["Hi,", "Hello,"], "own_line": false},
+    "linkedin_connection_note": {"named": ["Hi {name},", "Hello {name},"], "unnamed": ["Hi,", "Hello,"], "own_line": false}
+  },
+  "signoff_channels": ["email", "inmail", "linkedin_message"],
+  "signoff": "Best regards,\n{owner_name}",
+  "source_line": {"required": true},
+  "subject_channels": ["email", "inmail"],
+  "subject_generic": ["following up", "follow up", "quick question", "hello", "hi", "introduction", "checking in", "opportunity", "connecting"],
+  "limits": {
+    "linkedin_connection_note": {"max_chars": 200},
+    "inmail": {"max_chars": 1900},
+    "email": {"max_words": 150},
+    "max_exclamation_marks": 1,
+    "max_question_marks": 2
+  },
+  "hooks": {
+    "work_authorised": ["\\bwork[ -]authori[sz]ed\\b", "\\bno (visa )?sponsorship\\b", "\\bright to work\\b"],
+    "shared_school": ["\\bfellow (alumna|alumnus|graduate)\\b", "\\bfrom the same (school|university|programme|program)\\b"]
+  },
+  "register_phrases": ["i would like to express my interest", "express my interest", "i hope this finds you well", "excited", "passionate"],
+  "banned_contractions": {
+    "why": "Optional. If your own emails write 'I am' and 'I would' in full, list the contractions here so drafts match you. Empty means no contraction is banned.",
+    "words": []
+  },
+  "flag_phrases": {
+    "bare_command": {"why": "Flag, do not block: a bare command reads as rude to a stranger. 'Could you' stays allowed.", "words": ["send it", "tell me", "just tell me what you need"]}
+  },
+  "flag_regex": {
+    "bare_i_want": {"why": "Flag a bare 'I want' used as a request; 'I would like' reads better to a stranger.", "patterns": ["\\bI\\s+want(?:ed)?\\s+to\\b"]},
+    "found_you_opening": {"why": "Do not open by explaining how you found the person. Checked on the first body sentence only.", "patterns": ["\\bI\\s+(came\\s+across|found|stumbled\\s+(up)?on|saw)\\s+(you|your\\s+(profile|name|post|email|contact))\\b"]},
+    "thanks_in_advance": {"why": "'Thanks in advance' assumes a favour not yet agreed. Flag it on cold messages.", "patterns": ["\\bthanks?(?:\\s+you)?\\s+in\\s+advance\\b"], "purposes": ["pre_application", "relationship"]}
+  },
+  "all_caps_allow": ["HTML", "JSON", "GDPR", "CEFR", "IELTS", "TOEFL", "NASA", "GmbH", "SaaS", "KPIs", "EBIT", "EBITDA"],
+  "placeholders": ["n/a", "na", "unknown", "tbd", "todo", "see above", "as discussed", "...", "xxx", "placeholder", "lorem ipsum", "insert here"]
+}

@@ -1,0 +1,30 @@
+# LEDGER. THE RECORD: one row per SUBMITTED application.
+#   `04_RECORD/Application Log.md` is a journal: it is appended to and holds no
+#   state table. Every script that decides whether to apply, whether a company
+#   is a duplicate, or what the funnel reads, reads THIS file and nothing else.
+#   Two records that both claim to be the truth drift apart; that is why there is one.
+#
+# SCOPE: SUBMITTED APPLICATIONS ONLY. One row per application, not per company.
+#   Roles that were screened out (KILLED) or never submitted (staged, CV built,
+#   decision outstanding) are NOT here. They are journal entries in the Log.
+#
+# APPEND ONLY. To change an outcome, edit that row's outcome and last_event fields
+#   only, and write a journal line in the Log saying what changed and why.
+#   Never delete a row. A withdrawn application becomes VOID, it does not vanish.
+#
+# FIELDS  company \t role \t applied \t outcome \t last_event \t interviewed \t
+#         board \t track \t letter \t contact
+#   applied / last_event : YYYY-MM-DD or UNKNOWN. NEVER a guessed date.
+#   outcome     : OPEN | REJECTED | INTERVIEW | ACCEPTED | VOID
+#                 ACCEPTED: an offer the owner took.
+#   interviewed : YES if a screen or interview was ever scheduled or held, whatever
+#                 happened afterwards. A rejection after an interview is still YES.
+#   board       : where the posting was found (see Job Boards by Country.md).
+#   track       : the search track id from 00_ME/ledge.config.json (for example A).
+#   letter      : none | template | tailored.
+#   contact     : YES if a named human was written to, NO otherwise.
+#
+# Lines starting with # are comments; every script skips them. The first data row
+# goes under this block. EXAMPLE of a row (do not add it, it is invented):
+#   Example GmbH	Junior Analyst	2026-01-15	OPEN	2026-01-15	NO	Indeed	A	tailored	NO
+# company	role	applied	outcome	last_event	interviewed	board	track	letter	contact

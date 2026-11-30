@@ -1,0 +1,11 @@
+# YOUR OWN ATS boards. The daily hunt (07_OPS/ats_sweep.py) sweeps every row here plus ../worldwide/ATS-SLUGS-WORLDWIDE.tsv, through public JSON APIs, no login.
+# Public feeds (ats column): greenhouse, lever, ashby, personio, smartrecruiters, workable, recruitee. Easiest: python3 07_OPS/ats_sweep.py add <careers-page-url> --name "Company".
+# Add a row for every employer you pick on purpose (SOURCES.md section 3, step one) that runs one of those feeds. One board per line, tab separated.
+# Find the slug in the employer's apply link: job-boards.greenhouse.io/<slug>, jobs.lever.co/<slug>, jobs.ashbyhq.com/<slug>. Test it by opening the API URL once.
+# A line starting with # is skipped. Comment out a dead board instead of deleting it, and write why and when in the note: "DEAD <date>: HTTP 404 on two sweeps".
+# A board with 0 jobs is EMPTY, not dead: note it and recheck by hand later.
+# The rows below are commented EXAMPLES with invented slugs. Replace them with your own.
+# ats	slug	company	added	note
+# greenhouse	examplegmbh	Example GmbH	2026-01-15	EXAMPLE: picked on purpose, works in English
+# lever	example-labs	Example Labs	2026-01-15	EXAMPLE: found through a site: search, verified on its own board
+# ashby	example-co	Example Co	2026-01-15	EXAMPLE | DEAD 2026-02-01: HTTP 404 on two sweeps

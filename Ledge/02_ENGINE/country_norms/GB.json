@@ -1,0 +1,42 @@
+{
+  "country_code": "GB",
+  "country_name": "United Kingdom",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {"expected": ["en"], "english_ok": "yes", "rule": "Write the CV in English. Call it a CV, never a resume.", "spelling": "British English"},
+  "length": {"max_pages": 2, "max_pages_early_career": 2, "full_pages_only": true},
+  "paper": "A4",
+  "photo": "never",
+  "date_of_birth": "never",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "never",
+  "gender": "never",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "education", "experience", "skills", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "on_request",
+  "salary": {"on_cv": false, "on_form": "common", "in_letter": "never", "framing": "gross per year, a researched range", "period": "year", "currency": "GBP", "history_question_legal": true},
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 400, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {"show": "include", "local_scale": "First, 2:1, 2:2, Third", "filter_line": "2:1 or above at many graduate schemes", "rule": "State the real grade and its scale. Never claim a UK class that no official body issued."},
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "Greenhouse", "Lever", "SuccessFactors"],
+  "screening_notes": "The most automated graduate market in this set: form, situational judgement test, reasoning tests, one-way recorded video interview, assessment centre, often before a person reads the CV. Every timed test and video step goes to the owner with its deadline; no agent ever sits one.",
+  "silent_rejection_risk": "A photo, date of birth or other protected detail. Some firms set such CVs aside to avoid discrimination claims (Equality Act 2010).",
+  "changing": [],
+  "contested": [
+    {"field": "work_permit_line", "positions": ["Right to work is asked on the form, so the CV can leave it out", "A one-line permit note in the header stops a reader assuming the owner needs sponsorship"], "chosen": "one_line_header, only when facts.work_authorisation holds a cv_line for GB", "why": "A true permit fact answers the reader's real question. Unverified by a dated source: ATLAS to confirm."}
+  ],
+  "unverified": ["work_permit_line", "europass", "ats_common", "layout.font_pt_min", "salary.in_letter"],
+  "sources": [
+    {"title": "University of Kent careers, writing a CV", "url": "https://student.kent.ac.uk/careers/making-applications/cv", "accessed": "2026-11-27", "supports": ["length", "photo", "date_of_birth", "gender", "marital_status", "references", "section_order", "hobbies", "document_name"], "quality": "university", "quote": "A maximum of 2 sides of A4. UK CVs do not tend to include a photograph. Do not include any personal information such as age, date of birth, gender, marital status, or disability."},
+    {"title": "Ledge country norms research, United Kingdom section (Prospects, GraduatesFirst)", "url": "https://www.prospects.ac.uk/careers-advice/cvs-and-cover-letters/example-cvs", "accessed": "2026-08-17", "supports": ["cover_letter", "salary", "grades", "screening_notes", "full_pages_only"], "quality": "old_note", "quote": "Two sides of A4, not 1 and a half. Graduate schemes often filter at 2:1 or above. No UK salary history ban."}
+  ]
+}

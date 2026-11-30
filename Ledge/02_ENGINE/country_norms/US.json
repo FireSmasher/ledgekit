@@ -1,0 +1,47 @@
+{
+  "country_code": "US",
+  "country_name": "United States",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "Resume",
+  "cv_language": {"expected": ["en"], "english_ok": "yes", "rule": "Write in English. In the US a CV means a long academic CV; send a resume unless the role is faculty, research or medical.", "spelling": "American English"},
+  "length": {"max_pages": 2, "max_pages_early_career": 1, "preferred_pages": 1, "full_pages_only": false},
+  "paper": "Letter",
+  "photo": "never",
+  "date_of_birth": "never",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "form_only",
+  "marital_status": "never",
+  "gender": "never",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "experience", "education", "projects", "leadership", "skills"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "avoid",
+  "references": "omit",
+  "salary": {"on_cv": false, "on_form": "common", "in_letter": "never", "framing": "gross base salary per year, a researched range for that metro area; never below a range the posting states", "period": "year", "currency": "USD", "history_question_legal": null},
+  "cover_letter": {"habit": "optional", "max_pages": 1, "words_max": 350, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {"show": "optional", "local_scale": "GPA out of 4.0", "filter_line": "3.0 or 3.5 at some large employers", "rule": "Show GPA only if strong. A foreign grade keeps its own scale. Never compute a 4.0 GPA from a foreign transcript and show it as if a school issued it."},
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "Greenhouse", "Lever", "iCIMS", "Taleo", "Ashby"],
+  "screening_notes": "Keyword screening in the ATS is the most aggressive of any market. Forms ask two separate questions: are you authorised to work in the US, and will you now or later need sponsorship. Answer both from facts, never guess. Bullets are results first and counted.",
+  "silent_rejection_risk": "A photo or any age, gender or family detail, or a two page resume from a student. Some firms discard photo resumes unread on legal advice.",
+  "changing": [
+    {"field": "salary", "direction": "More states and cities ban salary history questions and require pay ranges in postings. Check the state of the posting every time.", "source": "Ledge country norms research, United States section"}
+  ],
+  "contested": [
+    {"field": "length", "positions": ["One page for students and new graduates", "Two pages are fine for recent graduates with more experience"], "chosen": "1 page early career, 2 pages only with real full-time experience", "why": "Most US university career services say one page for students; one page cannot hurt."},
+    {"field": "references", "positions": ["Write references available on request", "Leave the line off; it is filler in the US"], "chosen": "omit", "why": "Harvard says do not list references; the line wastes space."}
+  ],
+  "unverified": ["europass", "ats_common", "layout.font_pt_min", "grades.filter_line", "section_order (Harvard: headings in order of importance)"],
+  "sources": [
+    {"title": "Harvard FAS Mignone Center for Career Success, create a strong resume", "url": "https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/", "accessed": "2026-11-27", "supports": ["photo", "references", "date_of_birth", "gender", "section_order", "cover_letter"], "quality": "university", "quote": "Don't: Include a picture. Don't: Include age or gender. Don't: List references. Keep letters concise and factual, no more than a single page."},
+    {"title": "US EEOC, prohibited employment policies and practices", "url": "https://www.eeoc.gov/prohibited-employment-policiespractices", "accessed": "2026-11-27", "supports": ["photo", "date_of_birth", "gender", "marital_status", "nationality_line"], "quality": "official", "quote": "Information regarding race, sex, national origin, age, and religion are irrelevant in such determinations. If needed for identification purposes, a photograph may be obtained after an offer of employment is made and accepted."},
+    {"title": "US university career services pages on resume length and paper (Penn State, Syracuse, SDSU, Colorado)", "url": "https://artsandsciences.syracuse.edu/student-success/career-exploration/resumes/", "accessed": "2026-11-27", "supports": ["length", "paper"], "quality": "snippet", "quote": "Use 8 1/2 by 11 inch paper. One page is the default unless you have more than 5 years of experience or are applying to a research or academic role (Penn State)."},
+    {"title": "Ledge country norms research, United States section", "url": "https://www.williamsmullen.com/insights/news/legal-news/virginia-mandates-pay-transparency-and-bans-pay-history-inquiries-starting", "accessed": "2026-08-17", "supports": ["salary", "screening_notes", "document_name"], "quality": "old_note", "quote": "Salary history and expected salary are different questions. State-level salary rules change frequently; re-verify before relying on any specific state."}
+  ]
+}

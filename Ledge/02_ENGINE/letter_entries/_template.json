@@ -1,0 +1,21 @@
+{
+ "_about": "EXAMPLE letter entry for the invented Jane Doe. Copy to letter_entries/<slug>.json (same slug as the CV plan in entries/), then replace every value. Files whose name starts with _ are never loaded. Rules: 02_ENGINE/letter_prompt.md. Tokens: @NAME, @PREFERRED, @AVAIL, @GOAL (letters.py).",
+ "company": "Example GmbH",
+ "role": "Data Analyst",
+ "country": "GB",
+ "track": "A",
+ "language": "en",
+ "channel": "form",
+ "form_field": true,
+ "greeting": "Dear Example GmbH hiring team,",
+ "paras": [
+  {"kind": "found", "text": "I found the Data Analyst role on your careers page on 20 November, after using your product during my internship."},
+  {"kind": "duty", "answers": "Build reporting that teams use to plan their work (the posting's first duty)", "text": "Your posting puts reporting first. At Example GmbH I built a weekly product usage report in SQL and Python that the 12-person product team used to plan each sprint. You would get someone who has already shipped a report a team relies on every week."},
+  {"kind": "duty", "answers": "Talk to users and turn what they say into findings", "text": "I also ran 14 customer interviews and summarised the findings for the head of product, so I am used to turning loose conversations into a clear page."},
+  {"kind": "project", "text": "In a course project I owned the model for a weekly demand forecast for a sample retailer, in a team of 4."},
+  {"kind": "why", "text": "I want to work at Example GmbH because the product I used every day during my internship is the one this team measures."},
+  {"kind": "goal", "text": "In five years I want to @GOAL"},
+  {"kind": "availability", "text": "@AVAIL."}
+ ],
+ "close": "Kind regards,"
+}

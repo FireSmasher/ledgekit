@@ -1,0 +1,132 @@
+{
+ "version": "structure.v1",
+ "note": "Invented messages for the kit. 10 that do the job, 8 that each break one question (named in violates). Add your own to make the bar yours.",
+ "cases": [
+  {
+   "id": "S-G01",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your talk at the logistics meetup on pallet tracking is why I am writing. I built a stock forecast for a small wholesaler last year and the same problem came up. Would ten minutes next week work?",
+   "fact": "talk at the logistics meetup on pallet tracking"
+  },
+  {
+   "id": "S-G02",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your team's case study on cutting invoice errors by half matches work I did on supplier data at a trading firm. Is the analyst role still open to working students?",
+   "fact": "case study on cutting invoice errors"
+  },
+  {
+   "id": "S-G03",
+   "expected": "Approved",
+   "purpose": "relationship",
+   "body": "Thank you for answering my question about the data team at the career fair on Monday. I applied for the junior analyst role this morning and named you as the person I spoke to.",
+   "fact": "spoke at the career fair on Monday"
+  },
+  {
+   "id": "S-G04",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your article on moving the billing system to monthly releases was the clearest account of that change I have read. I have run two such migrations myself. Could I ask how you staffed the testing?",
+   "fact": "article on monthly releases"
+  },
+  {
+   "id": "S-G05",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your opening for a product intern mentions the new route planner. I built a small route planner for a bike courier last spring, and the code is public. Is the portal the right first step?",
+   "fact": "opening mentions the new route planner"
+  },
+  {
+   "id": "S-G06",
+   "expected": "Approved",
+   "purpose": "relationship",
+   "body": "Thanks for the quick reply on Friday about the start date. September works for me, and I can sign the forms whenever they are ready.",
+   "fact": "reply on Friday about the start date"
+  },
+  {
+   "id": "S-G07",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your hiring post said the finance team is moving from spreadsheets to a planning tool. I did the same move for a family firm with forty staff. Would a short call help before I apply?",
+   "fact": "finance team moving from spreadsheets"
+  },
+  {
+   "id": "S-G08",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "I enjoyed your podcast episode on hiring juniors in operations, especially the point about first-week projects. I am applying for the operations trainee role and would value one tip on what you look for.",
+   "fact": "podcast episode on hiring juniors"
+  },
+  {
+   "id": "S-G09",
+   "expected": "Approved",
+   "purpose": "relationship",
+   "body": "Thank you for the interview yesterday. Your question on the warehouse data made me check my numbers again, and the second version is attached as promised.",
+   "fact": "interview yesterday"
+  },
+  {
+   "id": "S-G10",
+   "expected": "Approved",
+   "purpose": "pre_application",
+   "body": "Your company page says the Lisbon office opens in spring. I speak Portuguese and have lived there for two years. Is there a contact for the opening team?",
+   "fact": "Lisbon office opens in spring"
+  },
+  {
+   "id": "S-B01",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "specific",
+   "body": "I am writing to you about opportunities at your company. I am a hard worker with strong skills. Would you have time for a call?"
+  },
+  {
+   "id": "S-B02",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "specific",
+   "body": "I am applying to many companies in your sector and would love to hear about any openings. Please let me know."
+  },
+  {
+   "id": "S-B03",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "one_small_ask",
+   "body": "Your post on returns data was great. Could you review my CV, introduce me to your hiring manager and tell me how your interview process works?"
+  },
+  {
+   "id": "S-B04",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "one_small_ask",
+   "body": "Your talk on pricing models was useful. Could you walk me through how your team builds its quarterly forecast, step by step?"
+  },
+  {
+   "id": "S-B05",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "substantive_opening",
+   "body": "I hope you are doing well and having a great week. Your article on supplier audits matched my own project at a trading firm. Is the analyst role still open?"
+  },
+  {
+   "id": "S-B06",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "substantive_opening",
+   "body": "I am reaching out to connect. Your team's work on the new booking app looks close to what I built last year. Would ten minutes work?"
+  },
+  {
+   "id": "S-B07",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "ending_adds",
+   "body": "Your post on route planning matched my courier project. Would ten minutes next week work? Thank you so much. I really appreciate it. Thanks again for your time."
+  },
+  {
+   "id": "S-B08",
+   "expected": "Rejected",
+   "purpose": "pre_application",
+   "violates": "ending_adds",
+   "body": "Your team's case study on invoice errors matches my supplier data work. Is the analyst role open? As I said, I worked on supplier data and invoices."
+  }
+ ]
+}

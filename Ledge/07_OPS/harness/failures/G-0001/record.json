@@ -1,0 +1,20 @@
+{
+  "id": "G-0001",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "golden",
+  "target": "slop",
+  "expected_verdict": "Approved",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "text": "Thank you for the call on Tuesday. The point about weekly returns data stuck with me, and I have started the case study you mentioned. I will send it when it is done."
+  },
+  "why_it_should_be_approved": "A plain, specific thank-you. A gate that drifts into rejecting everything fails here.",
+  "reason_must_mention": [],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

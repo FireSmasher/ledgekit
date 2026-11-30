@@ -1,0 +1,62 @@
+{
+  "country_code": "IE",
+  "country_name": "Ireland",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {"expected": ["en"], "english_ok": "yes", "rule": "English (an Irish-language CV only where the posting asks for one).", "spelling": "Irish and British English (programme, organise, colour)"},
+  "length": {"max_pages": 2, "max_pages_early_career": 2, "preferred_pages": 2, "full_pages_only": true},
+  "paper": "A4",
+  "photo": "omit",
+  "date_of_birth": "never",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "never",
+  "gender": "never",
+  "address_detail": "full",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "experience", "education", "skills", "interests", "references"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "on_request",
+  "attachments_expected": [],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "if_asked",
+    "framing": "gross per year",
+    "period": "year",
+    "currency": "EUR",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 400, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "include",
+    "local_scale": "Degree classes: First (1.1), Second Class Honours Grade 1 (2.1), Grade 2 (2.2), Third, Pass. Leaving Certificate: H1 to H8 (higher level), O1 to O8 (ordinary level)",
+    "filter_line": "Graduate programmes often ask for a 2.1 or above (unverified, read the posting)",
+    "rule": "State the real grade and its own scale. Never claim an Irish degree class that no Irish body issued."
+  },
+  "hobbies": "include",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "SAP SuccessFactors", "Greenhouse", "Taleo"],
+  "screening_notes": "Application forms are widespread and must arrive before the closing date; a late form may not be considered. Graduate programmes often add online tests and a video interview. Forms ask about the right to work in Ireland.",
+  "silent_rejection_risk": "A photo or date of birth on the CV, or a late application form.",
+  "variants": [],
+  "changing": [
+    {"field": "salary.history_question_legal", "direction": "The EU Pay Transparency Directive (2023/970) bars asking applicants about past pay once a country has written it into law. Unverified for Ireland: ATLAS checks the Irish law first each week.", "source": "unverified"}
+  ],
+  "contested": [
+    {"field": "references", "positions": ["Irish CV guides citing the state job service: 'References available on request' is fine", "Some guides: graduates list two referees, one academic and one from work"], "chosen": "on_request", "why": "It cannot hurt, and it keeps referees' details off a document that is passed around. Names go on the form when asked, only with consent."},
+    {"field": "address_detail", "positions": ["gradireland: email, phone and address are musts", "Many employers now accept city and county only"], "chosen": "full (allowed; the build prints what facts.json holds)", "why": "The Irish graduate careers publisher lists the address as a must."}
+  ],
+  "sources": [
+    {"title": "EURES, Living and working conditions: Ireland", "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-ireland_en", "accessed": "2026-11-27", "supports": ["length", "photo", "hobbies", "section_order", "screening_notes"], "quality": "official", "quote": "You only need to supply a photograph if this is requested on the form. ... Your CV should be one to two pages long ... Your interests and hobbies. Companies in Ireland like to get an idea of what you do outside work."},
+    {"title": "gradireland, How to write a graduate technical CV", "url": "https://gradireland.com/careers-advice/how-write-graduate-technical-cv", "accessed": "2026-11-27", "supports": ["length", "photo", "date_of_birth", "gender", "address_detail", "summary", "grades", "section_order"], "quality": "recruiter", "quote": "Your CV should be either one or two full pages long. ... your email address, telephone number, and your address are musts. ... You shouldn't include a photo of yourself or information such as your date of birth, gender or ethnicity."},
+    {"title": "gradireland, Creating a CV and cover letter for graduate HR jobs", "url": "https://gradireland.com/careers-advice/cvs-applications-and-tests/creating-cv-and-cover-letter-graduate-hr-jobs", "accessed": "2026-11-27", "supports": ["marital_status", "date_of_birth", "cover_letter"], "quality": "snippet", "quote": "There is no need to include your date of birth, gender, ethnicity or marital status in your CV. Try to limit the length of your CV to two pages."},
+    {"title": "Citizens Information, Equality in the workplace", "url": "https://www.citizensinformation.ie/en/employment/equality-in-work/equality-in-the-workplace/", "accessed": "2026-11-27", "supports": ["date_of_birth", "marital_status", "gender", "photo"], "quality": "snippet", "quote": "There are 9 grounds for discrimination, known as the protected grounds."},
+    {"title": "cvtemplate.ie, CV references example (Ireland)", "url": "https://cvtemplate.ie/references-on-a-cv/", "accessed": "2026-11-27", "supports": ["references"], "quality": "snippet", "quote": "The Irish convention is one line at the end of the CV: References available on request."}
+  ]
+}

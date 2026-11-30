@@ -1,0 +1,24 @@
+{
+ "_about": "EXAMPLE CV plan for the invented Jane Doe, built from 01_PROFILE/facts.example.json. A plan holds ids only, never text. tailor_variants.py pool writes <slug>.auto.json; FORGE copies it to entries/<slug>.json, judges it (10_PLAYBOOKS/cv-tailor.md) and runs tailor_variants.py check. Files whose name starts with _ are templates.",
+ "company": "Example GmbH",
+ "role": "Data Analyst",
+ "slug": "example-gmbh-data-analyst",
+ "country": "GB",
+ "track": "A",
+ "avail_kind": "default",
+ "cv_language": "en",
+ "summary": true,
+ "sections": {
+  "experience": [{"id": "exp.example-gmbh", "bullets": ["exp.example-gmbh.1", "exp.example-gmbh.2"]}],
+  "projects": [{"id": "proj.demand-forecast", "bullets": ["proj.demand-forecast.1"]}],
+  "leadership": [{"id": "lead.analytics-society", "bullets": ["lead.analytics-society.1"]}],
+  "education": ["edu.example-university"],
+  "certifications": ["cert.sql-example"],
+  "skills": ["skill.data", "skill.tools"]
+ },
+ "note": [
+  "exp.example-gmbh.1 leads: it answers the posting's first must-have, weekly reporting in SQL",
+  "exp.example-gmbh.2 stays: the posting asks for work with stakeholders",
+  "exp.example-gmbh.3 is out: verified false, no source yet"
+ ]
+}

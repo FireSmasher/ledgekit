@@ -1,0 +1,86 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/stop_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/gmail_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*([Cc]hrome|[Bb]rowser|[Pp]laywright|[Pp]uppeteer|[Cc]omputer).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/ledge_submit_guard.py\" || exit 2",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/browser_credentials_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/config_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/write_boundary_guard.py\" || exit 2",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/emdash_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/delete_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit|mcp__.*([Cc]hrome|[Bb]rowser|[Pp]laywright|[Pp]uppeteer|[Cc]omputer).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "LEDGE_HOME=\"{{LEDGE_HOME}}\" \"{{PYTHON}}\" -I -B \"{{GUARDS_DIR}}/floor_guard.py\" || exit 2",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

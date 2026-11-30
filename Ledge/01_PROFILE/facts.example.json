@@ -1,0 +1,337 @@
+{
+  "_about": "EXAMPLE facts for an invented person, Jane Doe, at Example GmbH. Every value is made up. Onboarding writes your own 01_PROFILE/facts.json in this shape; install/FACTS-SCHEMA.md explains each key. The CV and letter engine uses ONLY lines whose verified flag is true and whose source points at a file you hold.",
+  "schema_version": 1,
+  "updated": "2026-11-27",
+
+  "identity": {
+    "full_legal_name": "Jane Alexandra Doe",
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "cv_name": "Jane Doe",
+    "preferred_name": "Jane",
+    "pronouns": "",
+    "date_of_birth": "1999-04-12",
+    "place_of_birth": "Exampletown, Exampleland",
+    "nationalities": ["XX"],
+    "marital_status": "",
+    "gender": "",
+    "photo": {"path": "01_PROFILE/photo/headshot.jpg", "taken": "2026-09-01", "use": "only where the country norms say expected"},
+    "contact": {
+      "email": "jane.doe@example.com",
+      "phone": "+00 000 000 0000",
+      "linkedin": "https://www.linkedin.com/in/jane-doe-example",
+      "github": "https://github.com/jane-doe-example",
+      "website": ""
+    },
+    "address": {
+      "street": "1 Example Street",
+      "postcode": "00000",
+      "city": "Exampletown",
+      "region": "",
+      "country": "Exampleland",
+      "country_code": "XX"
+    },
+    "relocation": {"willing": true, "countries": ["NL", "IE", "DE"], "note": "EXAMPLE: can move within 6 weeks"},
+    "driving_licence": {"held": false, "class": ""},
+    "source": "01_PROFILE/01-identity.md",
+    "verified": true,
+    "verified_on": "2026-11-27"
+  },
+
+  "work_authorisation": [
+    {
+      "country": "XX",
+      "status": "citizen",
+      "document": "passport",
+      "valid_until": "",
+      "hours_cap_per_week": null,
+      "needs_sponsorship": false,
+      "cv_line": "",
+      "form_answer": "Yes, I have the right to work in Exampleland.",
+      "source": "03_SOURCES/passport.pdf",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    },
+    {
+      "country": "NL",
+      "status": "needs a work permit",
+      "document": "",
+      "valid_until": "",
+      "hours_cap_per_week": null,
+      "needs_sponsorship": true,
+      "cv_line": "Will need a Netherlands highly skilled migrant permit",
+      "form_answer": "I will need visa sponsorship to work in the Netherlands.",
+      "source": "01_PROFILE/02-authorisation.md#netherlands",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "availability": {
+    "earliest_start": "2027-07-01",
+    "notice_period": "none",
+    "hours_per_week": 40,
+    "end_of_studies": "2027-06-30",
+    "min_commitment_months": 6,
+    "max_commitment_months": null,
+    "lines": {
+      "default": "Available full time from {earliest_start}",
+      "part-time": "Available 20 hours a week until {end_of_studies}, full time from {earliest_start}"
+    },
+    "source": "01_PROFILE/02-authorisation.md#availability",
+    "verified": true,
+    "verified_on": "2026-11-27"
+  },
+
+  "summary": {
+    "text": "Analyst with two internships in product analytics and operations. Built the weekly reporting that a 12-person team used to plan its work. Comfortable with SQL, Python and stakeholder updates.",
+    "max_words": 75,
+    "source": "01_PROFILE/05-experience.md#summary",
+    "verified": true,
+    "verified_on": "2026-11-27"
+  },
+
+  "experience": [
+    {
+      "id": "exp.example-gmbh",
+      "org": "Example GmbH",
+      "org_descriptor": "B2B software, 200 people",
+      "place": "Exampletown, Exampleland",
+      "role": "Product Analyst Intern",
+      "employment_type": "internship",
+      "start": "2026-01",
+      "end": "2026-07",
+      "current": false,
+      "bullets": [
+        {
+          "id": "exp.example-gmbh.1",
+          "text": "Built a weekly product usage report in SQL and Python that the 12-person product team used to plan each sprint",
+          "tags": ["analytics", "sql", "python", "reporting"],
+          "numbers": ["12-person"],
+          "source": "03_SOURCES/example-gmbh-internship-certificate.pdf",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        },
+        {
+          "id": "exp.example-gmbh.2",
+          "text": "Ran 14 customer interviews and summarised the findings for the head of product",
+          "tags": ["research", "stakeholders"],
+          "numbers": ["14"],
+          "source": "01_PROFILE/05-experience.md#example-gmbh",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        },
+        {
+          "id": "exp.example-gmbh.3",
+          "text": "Cut report preparation time by 40 per cent",
+          "tags": ["automation"],
+          "numbers": ["40 per cent"],
+          "source": "",
+          "verified": false,
+          "verified_on": "",
+          "note": "EXAMPLE of a line the engine refuses: no source yet. It stays out of every CV until the owner proves it."
+        }
+      ],
+      "source": "03_SOURCES/example-gmbh-contract.pdf",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    },
+    {
+      "id": "exp.sample-logistics",
+      "org": "Sample Logistics Ltd",
+      "org_descriptor": "freight forwarder",
+      "place": "Sampleville, Exampleland",
+      "role": "Operations Assistant (part time)",
+      "employment_type": "part-time",
+      "start": "2024-09",
+      "end": "2025-12",
+      "current": false,
+      "bullets": [
+        {
+          "id": "exp.sample-logistics.1",
+          "text": "Tracked about 300 shipments a month in a shared spreadsheet and flagged late ones to the team lead each morning",
+          "tags": ["operations", "excel"],
+          "numbers": ["300"],
+          "source": "03_SOURCES/sample-logistics-reference.pdf",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        }
+      ],
+      "source": "03_SOURCES/sample-logistics-reference.pdf",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "education": [
+    {
+      "id": "edu.example-university",
+      "org": "Example University",
+      "place": "Exampletown, Exampleland",
+      "degree": "BSc",
+      "field": "Business Analytics",
+      "start": "2023-09",
+      "end": "2027-06",
+      "status": "expected",
+      "grade": {
+        "value": "3.6",
+        "scale": "4.0",
+        "as_written": "GPA 3.6/4.0",
+        "rank": "",
+        "conversions": [
+          {"country": "DE", "value": "", "issued_by": "", "source": "", "note": "EXAMPLE: no official conversion issued, so the CV states the real grade and its scale only"}
+        ]
+      },
+      "thesis": "",
+      "bullets": [
+        {
+          "id": "edu.example-university.1",
+          "text": "Coursework: statistics, databases, operations management",
+          "tags": ["statistics", "databases"],
+          "numbers": [],
+          "source": "03_SOURCES/example-university-transcript.pdf",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        }
+      ],
+      "source": "03_SOURCES/example-university-enrolment.pdf",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "proj.demand-forecast",
+      "org": "Course project, Example University",
+      "place": "",
+      "role": "Team of 4, owned the model",
+      "start": "2025-10",
+      "end": "2025-12",
+      "url": "https://github.com/jane-doe-example/demand-forecast",
+      "bullets": [
+        {
+          "id": "proj.demand-forecast.1",
+          "text": "Built a weekly demand forecast for a sample retailer; graded 1st of 22 teams",
+          "tags": ["python", "forecasting"],
+          "numbers": ["1st of 22"],
+          "source": "03_SOURCES/course-grade-sheet.pdf",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        }
+      ],
+      "source": "01_PROFILE/06-project-evidence.md#demand-forecast",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "leadership": [
+    {
+      "id": "lead.analytics-society",
+      "org": "Example University Analytics Society",
+      "place": "",
+      "role": "Treasurer",
+      "start": "2024-09",
+      "end": "2025-06",
+      "bullets": [
+        {
+          "id": "lead.analytics-society.1",
+          "text": "Managed a yearly budget of 3,000 EUR and reported spending to 80 members",
+          "tags": ["budget", "leadership"],
+          "numbers": ["3,000 EUR", "80"],
+          "source": "01_PROFILE/08-leadership.md#analytics-society",
+          "verified": true,
+          "verified_on": "2026-11-27"
+        }
+      ],
+      "source": "01_PROFILE/08-leadership.md#analytics-society",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "certifications": [
+    {
+      "id": "cert.sql-example",
+      "name": "Example SQL Certificate",
+      "issuer": "Example Learning Ltd",
+      "date": "2025-05",
+      "credential_id": "",
+      "url": "",
+      "source": "03_SOURCES/sql-certificate.pdf",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "skills": [
+    {
+      "id": "skill.data",
+      "label": "Data",
+      "items": ["SQL", "Python", "Excel"],
+      "text": "SQL, Python (pandas), Excel",
+      "evidence": ["exp.example-gmbh.1", "cert.sql-example"],
+      "source": "01_PROFILE/09-skills.md#data",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    },
+    {
+      "id": "skill.tools",
+      "label": "Tools",
+      "items": ["Jira", "Notion"],
+      "text": "Jira, Notion",
+      "evidence": ["exp.example-gmbh.1"],
+      "source": "01_PROFILE/09-skills.md#tools",
+      "verified": true,
+      "verified_on": "2026-11-27"
+    }
+  ],
+
+  "languages": [
+    {"language": "English", "cefr": "C1", "native": false, "certificate": "Example English Test, 2025", "as_written": "English (C1, certified)", "source": "03_SOURCES/english-certificate.pdf", "verified": true, "verified_on": "2026-11-27"},
+    {"language": "Examplish", "cefr": "C2", "native": true, "certificate": "", "as_written": "Examplish (native)", "source": "01_PROFILE/11-languages.md", "verified": true, "verified_on": "2026-11-27"},
+    {"language": "Dutch", "cefr": "A2", "native": false, "certificate": "", "as_written": "Dutch (A2, learning)", "source": "01_PROFILE/11-languages.md", "verified": true, "verified_on": "2026-11-27"}
+  ],
+
+  "interests": {
+    "text": "Long-distance running, chess",
+    "source": "01_PROFILE/09-skills.md#interests",
+    "verified": true,
+    "verified_on": "2026-11-27"
+  },
+
+  "references": [
+    {
+      "name": "Alex Sample",
+      "role": "Head of Product",
+      "org": "Example GmbH",
+      "email": "alex.sample@example.com",
+      "phone": "",
+      "relationship": "my manager during the internship",
+      "consent_given": true,
+      "consent_on": "2026-08-01",
+      "source": "01_PROFILE/08-leadership.md#references"
+    }
+  ],
+
+  "links": [
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/jane-doe-example", "show_on_cv": true},
+    {"label": "GitHub", "url": "https://github.com/jane-doe-example", "show_on_cv": true}
+  ],
+
+  "signature": {
+    "image_path": "",
+    "place_for_dating": "Exampletown",
+    "note": "Only used where the country norms say a signed and dated CV is expected."
+  },
+
+  "banned": {
+    "never_appears": ["Tableau", "fluent Dutch", "Fortune 500"],
+    "true_but_risky": [
+      {"phrase": "led the team", "say_instead": "owned the model in a team of 4", "why": "EXAMPLE: Jane did not manage people"}
+    ],
+    "never_about_self": ["passionate", "rockstar", "ninja"],
+    "source": "01_PROFILE/14-banned.md"
+  }
+}

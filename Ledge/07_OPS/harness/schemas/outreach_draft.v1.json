@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "outreach_draft.v1",
+  "title": "TRACE outreach draft. The handoff from TRACE to the owner. Done means this validates.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "handoff_type", "schema_version", "draft_id", "agent", "kind", "channel", "purpose",
+    "engagement", "target_tier", "company", "role", "recipient", "hook", "subject", "body",
+    "profile_facts_used", "assumptions", "next_action"
+  ],
+  "properties": {
+    "handoff_type": {"const": "outreach_draft"},
+    "schema_version": {"const": 1},
+    "draft_id": {"type": "string", "pattern": "^OD-[0-9]{8}-[0-9]{3}$"},
+    "agent": {"const": "TRACE"},
+    "kind": {"enum": ["draft", "blank_connection_request"]},
+    "channel": {"enum": ["email", "inmail", "linkedin_message", "linkedin_connection_note"]},
+    "purpose": {
+      "description": "No follow_up value: chasing follow-ups is not a tactic Ledge uses (10_PLAYBOOKS/outreach.md).",
+      "enum": ["pre_application", "relationship", "live_thread_reply", "interview_thank_you", "rejection_thank_you"]
+    },
+    "engagement": {"enum": ["full-time", "internship", "working-student", "part-time", "remote", "freelance", "none"]},
+    "target_tier": {
+      "description": "Position in the order of operations, 10_PLAYBOOKS/outreach.md. 1 live threads, 7 genuine cold.",
+      "type": "integer", "minimum": 1, "maximum": 7
+    },
+    "company": {"type": "string", "minLength": 2, "maxLength": 120},
+    "role": {"type": ["string", "null"], "maxLength": 160},
+    "recipient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "name_verified", "title", "how_found", "profile_url", "email", "email_source", "email_evidence_ref"],
+      "properties": {
+        "name": {"type": ["string", "null"], "minLength": 2, "maxLength": 120},
+        "name_verified": {"type": "boolean"},
+        "title": {"type": ["string", "null"], "maxLength": 160},
+        "how_found": {"enum": ["gmail_thread", "requisition", "alumni_directory", "company_site", "linkedin", "not_found"]},
+        "profile_url": {"type": ["string", "null"], "pattern": "^https://"},
+        "email": {"type": ["string", "null"], "pattern": "^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$"},
+        "email_source": {"enum": ["company_site", "imprint", "inbox_signature", null]},
+        "email_evidence_ref": {"type": ["string", "null"], "minLength": 8}
+      },
+      "if": {"properties": {"name_verified": {"const": true}}},
+      "then": {"properties": {"name": {"type": "string"}}}
+    },
+    "specific_fact": {
+      "description": "The single most specific true thing about the recipient. Required for every draft: never draft from a name alone.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "source_ref", "source_quote"],
+      "properties": {
+        "text": {"type": "string", "minLength": 20, "maxLength": 300},
+        "source_ref": {"type": "string", "minLength": 8},
+        "source_quote": {"type": "string", "minLength": 10, "maxLength": 600}
+      }
+    },
+    "hook": {"description": "none, or one key of hooks in rules/outreach.json. contract.py checks it.", "type": "string", "minLength": 2, "maxLength": 40},
+    "subject": {"type": ["string", "null"], "maxLength": 90},
+    "body": {"type": ["string", "null"], "maxLength": 3000},
+    "profile_facts_used": {
+      "description": "Every claim about the owner in the body, and the 01_PROFILE file it comes from.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "profile_file"],
+        "properties": {
+          "claim": {"type": "string", "minLength": 3, "maxLength": 200},
+          "profile_file": {"type": "string", "pattern": "^01_PROFILE/.+\\.md$"}
+        }
+      }
+    },
+    "assumptions": {"type": "array", "items": {"type": "string", "minLength": 5, "maxLength": 300}},
+    "next_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["owner", "action", "done_when"],
+      "properties": {
+        "owner": {"const": "owner"},
+        "action": {"type": "string", "minLength": 20, "maxLength": 300},
+        "done_when": {"type": "string", "minLength": 15, "maxLength": 200}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"kind": {"const": "draft"}}},
+      "then": {"required": ["specific_fact"], "properties": {"body": {"type": "string", "minLength": 20}}}
+    },
+    {
+      "if": {"properties": {"kind": {"const": "blank_connection_request"}}},
+      "then": {"properties": {"channel": {"const": "linkedin_connection_note"}, "body": {"type": "null"}, "subject": {"type": "null"}}}
+    }
+  ]
+}

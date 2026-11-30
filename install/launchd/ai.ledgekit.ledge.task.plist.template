@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- One Ledge scheduled task. install/tasks.py fills every placeholder from the config schedule
+     (cron lines, moved into this Mac's time zone) and install.sh loads it. Do not edit the copy in
+     ~/Library/LaunchAgents: change 00_ME/ledge.config.json and run install.sh again. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>__LABEL__</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>__RUNTASK__</string>
+		<string>__TASK__</string>
+		<string>__PYTHON__</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>__HOME__</string>
+		<key>LEDGE_HOME</key>
+		<string>__LEDGE_HOME__</string>
+		<key>PATH</key>
+		<string>/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:__HOME__/.local/bin</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>StartCalendarInterval</key>
+	<array>
+__INTERVALS__
+	</array>
+	<key>StandardOutPath</key>
+	<string>__LOGDIR__/__TASK__.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>__LOGDIR__/__TASK__.err.log</string>
+</dict>
+</plist>

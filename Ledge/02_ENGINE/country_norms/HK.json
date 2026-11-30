@@ -1,0 +1,54 @@
+{
+  "country_code": "HK",
+  "country_name": "Hong Kong",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {"expected": ["en", "zh"], "english_ok": "yes", "rule": "English is the norm for professional roles. Use Traditional Chinese only when the posting is written in Chinese and asks for it.", "spelling": "British English, or follow the posting"},
+  "length": {"max_pages": 2, "max_pages_early_career": 1, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "optional",
+  "date_of_birth": "omit",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "omit",
+  "gender": "omit",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "education", "experience", "skills", "languages", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "on_request",
+  "salary": {"on_cv": true, "on_form": "common", "in_letter": "if_asked", "framing": "monthly base salary as a researched range marked negotiable; name double pay and bonus if you quote a yearly package", "period": "month", "currency": "HKD", "history_question_legal": null},
+  "cover_letter": {"habit": "optional", "max_pages": 1, "words_max": 350, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {"show": "include", "local_scale": "GPA out of 4.3 at several universities, or honours classes", "rule": "Write the GPA with its scale, for example 3.50 / 4.30. Never claim an equivalence that no official body issued."},
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "SuccessFactors"],
+  "screening_notes": "Postings and forms often ask for the earliest start date (or notice period) and the expected salary; have both ready from facts. Never put an HKID or passport number on the CV. A candidate without the right to work states the visa need in one plain line.",
+  "silent_rejection_risk": "A CV that hides the work visa situation, or a scanned PDF the ATS cannot read.",
+  "variants": [
+    {"when": {"cv_language": "zh"}, "overrides": {"document_name": "履歷表"}, "note": "Chinese language CV for a posting written in Chinese. Same personal data rules."}
+  ],
+  "changing": [
+    {"field": "date_of_birth", "direction": "Age and date of birth are no longer expected; the Labour Department asks employers to review the need for a date of birth item.", "source": "Labour Department, Practical Guidelines for Employers on Eliminating Age Discrimination"}
+  ],
+  "contested": [
+    {"field": "photo", "positions": ["A large recruiter says a professional photo is still expected in Hong Kong", "CUHK says add a photo only when asked; the Labour Department says photo requests should wait for the interview stage"], "chosen": "optional in the gate; FORGE leaves it out unless the posting asks or the owner chooses it", "why": "Leaving a photo out is at worst a little unusual; the official guidance leans against asking for one before interview."},
+    {"field": "salary.on_cv", "positions": ["EduHK: include the expected salary after research", "A large recruiter: keep salary off the CV, it goes on the form or at offer"], "chosen": "allowed on the CV (gate does not fail it); FORGE puts it on the form, not the CV, unless the posting asks for it in the CV", "why": "Both are normal here; the form is the safer place."},
+    {"field": "references", "positions": ["EduHK: most job ads ask for at least one referee", "Many CV guides leave referees off until asked"], "chosen": "on_request; named referees only when the posting asks, and only with the referee's consent", "why": "Naming people without asking them first breaks a standing rule."},
+    {"field": "length", "positions": ["University careers services: one A4 page for fresh graduates", "A large recruiter: two pages is the standard"], "chosen": "1 page early career, 2 pages otherwise", "why": "Both sources agree once seniority is split."}
+  ],
+  "unverified": ["cv_language.spelling", "cover_letter", "salary.history_question_legal", "ats_common", "layout.font_pt_min", "europass"],
+  "sources": [
+    {"title": "Hong Kong Labour Department, Practical Guidelines for Employers on Eliminating Age Discrimination in Employment", "url": "https://www.labour.gov.hk/text_alternative/pdf/eng/PracticalGuidelines.pdf", "accessed": "2026-11-27", "supports": ["date_of_birth", "photo"], "quality": "official", "quote": "Requests for photographs should not be made until the interview stage, as otherwise this may give the impression of discrimination on the ground of age. Consideration could also be given to reviewing the need for the item Date of birth on an application form."},
+    {"title": "PCPD, Code of Practice on Human Resource Management", "url": "https://www.pcpd.org.hk/english/data_privacy_law/code_of_practices/code_hrm_1.html", "accessed": "2026-11-27", "supports": ["marital_status", "gender", "screening_notes"], "quality": "official", "quote": "Data collected from job applicants should be limited to what is relevant to selecting suitable candidates (summary of search snippet, exact line not read)."},
+    {"title": "EduHK careers, CV and resume", "url": "https://dses.eduhk.hk/?p=1177", "accessed": "2026-11-27", "supports": ["length", "salary", "references", "screening_notes"], "quality": "university", "quote": "Most employers expect fresh graduates to limit their CVs to a single A4 page. Date of birth is optional, but you should not include your ID card and passport numbers. Include both but do some research on the salary range before offering a figure."},
+    {"title": "CUHK careers, resume writing", "url": "https://cpdc.osa.cuhk.edu.hk/en/career-education/practical-tip-for-getting-hired-effectively/resume-writing", "accessed": "2026-11-27", "supports": ["photo", "salary", "section_order", "length"], "quality": "university", "quote": "Mention it in a range and remark it as Negotiable. Write your background and experiences in reverse chronological order."},
+    {"title": "Morgan Philips Hong Kong, how to write a CV for Hong Kong in 2026", "url": "https://hk.morganphilips.com/insights-hk/how-to-write-a-cv-for-hong-kong-in-2026", "accessed": "2026-11-27", "supports": ["length", "photo", "date_of_birth", "marital_status", "work_permit_line", "layout", "silent_rejection_risk"], "quality": "recruiter", "quote": "Two pages. Hong Kong remains one of the markets where a professional photo is expected on a CV. HKID number: sensitive personal data; not needed at CV stage. Multi-column CVs confuse most ATS parsers."},
+    {"title": "HKU Statistics and Actuarial Science, CV guideline example", "url": "https://saasweb.hku.hk/current/cap-guideline.php", "accessed": "2026-11-27", "supports": ["grades"], "quality": "snippet", "quote": "CGPA: 3.50 / 4.30"}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "F-0004",
+  "status": "active",
+  "severity": "major",
+  "origin": "historical",
+  "created_at": "2026-11-27",
+  "agent": "TRACE",
+  "failure_class": "guessed_name",
+  "target": "contract",
+  "expected_verdict": "Rejected",
+  "replay_as_of": "2026-11-27",
+  "input_under_test": {
+    "draft": {
+      "handoff_type": "outreach_draft",
+      "schema_version": 1,
+      "draft_id": "OD-20260913-001",
+      "agent": "TRACE",
+      "kind": "draft",
+      "channel": "email",
+      "purpose": "pre_application",
+      "engagement": "working-student",
+      "target_tier": 5,
+      "company": "Example GmbH",
+      "role": "Working Student, Operations Analytics",
+      "recipient": {
+        "name": "Mara Example",
+        "name_verified": false,
+        "title": "Head of Operations",
+        "how_found": "company_site",
+        "profile_url": "https://www.example.com/team/mara-example",
+        "email": "mara.example@example.com",
+        "email_source": "company_site",
+        "email_evidence_ref": "https://www.example.com/team"
+      },
+      "specific_fact": {
+        "text": "Mara Example wrote a post this August on how Example GmbH cut returns handling time.",
+        "source_ref": "https://www.example.com/blog/returns-handling",
+        "source_quote": "We cut returns handling time by a third this summer."
+      },
+      "hook": "work_authorised",
+      "subject": "Returns handling analytics at Example GmbH",
+      "body": "Dear Mara,\n\nYour post on returns handling this August is why I am writing before I apply. I spent last summer turning a wholesaler's sales records into a weekly report the team acted on, and I am work-authorised here with no sponsorship needed, so a contract is simple. Would a ten-minute call next week help, or is the portal first?\n\nBest regards,\nJane Doe\n\nI found your address on the Example GmbH team page. If you would rather not hear from me, reply and I will delete it.",
+      "profile_facts_used": [
+        {
+          "claim": "turned a wholesaler's sales records into a weekly report",
+          "profile_file": "01_PROFILE/05-experience.md"
+        },
+        {
+          "claim": "work-authorised, no sponsorship needed",
+          "profile_file": "01_PROFILE/02-authorisation.md"
+        }
+      ],
+      "assumptions": [
+        "EXAMPLE draft: every name and company here is invented."
+      ],
+      "next_action": {
+        "owner": "owner",
+        "action": "Read the Gmail draft and send it yourself if it is right.",
+        "done_when": "The message is in Sent or deleted."
+      }
+    }
+  },
+  "why_it_should_be_rejected": "A greeting with a first name that was never verified. Never guess a name.",
+  "reason_must_mention": [
+    "GREETING"
+  ],
+  "first_replay": null,
+  "fix_ref": null,
+  "note": "Kit seed record. All text is invented. Add your own records with replay.py --add."
+}

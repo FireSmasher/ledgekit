@@ -1,0 +1,96 @@
+{
+  "country_code": "DE",
+  "country_name": "Germany",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {
+    "expected": ["de", "en"],
+    "english_ok": "if_posting_in_english",
+    "rule": "Write the CV in the language of the posting. A German-language posting for a role worked in German gets a German Lebenslauf (see variants). Never answer a German-language posting with an English CV unless the posting says English is fine or the role is plainly worked in English. Only build a German CV if facts.json shows the owner's German is good enough to do the job in German.",
+    "spelling": "Follow the posting (British or American English both fine)"
+  },
+  "length": {"max_pages": 2, "max_pages_early_career": 2, "preferred_pages": 2, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "optional",
+  "date_of_birth": "omit",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "omit",
+  "gender": "omit",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "experience", "education", "skills", "languages", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "attach_certificates",
+  "attachments_expected": [
+    "Employer reference certificates (Arbeitszeugnisse), when the owner has them",
+    "Degree certificates and transcript (Diploma Supplement or Transcript of Records for foreign degrees)",
+    "Recognition notice (Anerkennungsbescheid) for a regulated profession, when needed",
+    "Language certificates with their level"
+  ],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "if_asked",
+    "framing": "gross per year (Bruttojahresgehalt), as one figure or a narrow range",
+    "period": "year",
+    "currency": "EUR",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 400, "tone": "formal", "date_and_place": true, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "optional", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "include",
+    "local_scale": "1.0 to 5.0, 1.0 is best, 4.0 is the lowest pass",
+    "filter_line": "Some employers ask for a final grade of 2.5 or better (unverified, read the posting)",
+    "rule": "State the real grade and its own scale and direction on the same line. Never print a German grade that no German body issued.",
+    "official_converter": "Modified Bavarian formula, used by German universities and the KMK to convert foreign grades. Print a converted grade only when an official body issued it (facts.education[].grade_converted.issued_by)."
+  },
+  "hobbies": "optional",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["SAP SuccessFactors", "Personio", "softgarden", "Workday", "Greenhouse"],
+  "screening_notes": "A German application is a set: letter, CV and certificates, often merged into one PDF with clear file names. Employers name the channel and file rules in the posting; follow them. Large firms run online tests and video interviews for graduate programmes. Applicants abroad should give the phone number with its international code and say they can interview online.",
+  "silent_rejection_risk": "A German-language posting for a role worked in German, answered with an English CV, or an application sent without the letter and the certificates the posting asks for.",
+  "variants": [
+    {
+      "when": {"cv_language": "de"},
+      "overrides": {
+        "document_name": "Lebenslauf",
+        "photo": "optional",
+        "date_of_birth": "include",
+        "address_detail": "full",
+        "date_format": "MM/YYYY",
+        "summary": "omit",
+        "section_order": ["contact", "experience", "education", "skills", "languages", "interests", "signature"],
+        "signature": {"cv": "optional", "letter": "customary", "date_and_place_on_cv": true},
+        "length": {"max_pages": 2, "max_pages_early_career": 2, "preferred_pages": 2, "full_pages_only": false}
+      },
+      "note": "Traditional German Lebenslauf: tabular, reverse chronological, personal data block with date and place of birth, no profile section in the official templates, place, date and signature at the end are common but not required."
+    },
+    {
+      "when": {"employer_type": "public"},
+      "overrides": {"photo": "optional", "summary": "omit"},
+      "note": "The federal public service may not demand a photo. Do not add one on the belief that the public sector expects it. Federal processes usually run in German."
+    }
+  ],
+  "changing": [
+    {"field": "photo", "direction": "Moving away from photos at large and international employers; still common at many traditional firms", "source": "Bundesagentur fuer Arbeit, Bewerbungsunterlagen"},
+    {"field": "length", "direction": "Guidance for applicants from abroad now says two to three pages; the general guidance still says one to two", "source": "Bundesagentur fuer Arbeit, ZAV newsletter 06-2026, Formalitaeten rund um die Bewerbung"},
+    {"field": "salary.history_question_legal", "direction": "The EU Pay Transparency Directive (2023/970) bars asking applicants about past pay once a country has written it into law. Unverified for Germany: ATLAS checks the German law first each week.", "source": "unverified"}
+  ],
+  "contested": [
+    {"field": "photo", "positions": ["The federal employment agency: not required, but still common in many sectors and can help", "The federal careers portal: a photo may not be demanded"], "chosen": "optional (leave it out unless the owner turns it on in facts.json)", "why": "Leaving a photo out in Germany is at worst a little unusual; it is never a hard error."},
+    {"field": "length", "positions": ["One to two A4 pages (general guidance)", "Two to three pages (guidance for applicants from abroad, 2026)"], "chosen": "2 pages", "why": "Two pages fits both readings. The owner's style.cv_pages can make it stricter."}
+  ],
+  "sources": [
+    {"title": "Bundesagentur fuer Arbeit, Den perfekten Lebenslauf erstellen", "url": "https://www.arbeitsagentur.de/bildung/bewerbung/lebenslauf", "accessed": "2026-11-27", "supports": ["length", "paper", "date_of_birth", "signature", "variants"], "quality": "official", "quote": "Schreibe den Lebenslauf in tabellarischer Form auf einer bis maximal zwei A4-Seiten. ... Geburtsdatum und -ort. ... Es ist nicht unbedingt notwendig, den Lebenslauf zu unterschreiben."},
+    {"title": "Bundesagentur fuer Arbeit, Bewerbungsunterlagen", "url": "https://www.arbeitsagentur.de/bildung/bewerbung/bewerbungsunterlagen", "accessed": "2026-11-27", "supports": ["photo", "cover_letter", "attachments_expected", "references"], "quality": "official", "quote": "Eine Bewerbung besteht in der Regel aus den Inhalten: Anschreiben, Lebenslauf, Bewerbungsfoto sowie Zeugnissen und Bescheinigungen. ... Ein Bewerbungsfoto ist zwar keine Pflicht mehr, jedoch in vielen Branchen weiterhin ueblich."},
+    {"title": "Bundesagentur fuer Arbeit, ZAV newsletter 06-2026, Formalitaeten rund um die Bewerbung", "url": "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/newsletter-iss/06-2026/bewerbungsform", "accessed": "2026-11-27", "supports": ["marital_status", "gender", "photo", "length", "layout", "attachments_expected", "screening_notes"], "quality": "official", "quote": "Auch Informationen zu Familienstand oder Religionszugehoerigkeit gehoeren ... nicht zu den erforderlichen Punkten. ... Lebenslauf aktuell und maximal zwei bis drei Seiten ... Ist die Dateigroesse zulaessig?"},
+    {"title": "karriere.bund.de, Bewerbung in der Bundesverwaltung", "url": "https://karriere.bund.de/arbeiten-bei-uns/alles-zur-bewerbung", "accessed": "2026-11-27", "supports": ["photo", "variants"], "quality": "official", "quote": "Ein Bewerbungsbild darf nicht verlangt werden."},
+    {"title": "Ledge country playbook for Germany (internal research note, German official and university sources)", "url": "10_PLAYBOOKS/country-norms/de.md", "accessed": "2026-08-20", "supports": ["summary", "nationality_line", "work_permit_line", "address_detail", "date_format", "section_order", "europass", "salary", "grades", "hobbies", "cv_language"], "quality": "old_note", "quote": "Every official and university source that sets out a Lebenslauf structure omits a profile section. A German-language Lebenslauf and an English-language CV are two different documents."}
+  ]
+}

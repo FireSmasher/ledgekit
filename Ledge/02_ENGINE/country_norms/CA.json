@@ -1,0 +1,72 @@
+{
+  "country_code": "CA",
+  "country_name": "Canada",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "Resume",
+  "cv_language": {
+    "expected": ["en", "fr"],
+    "english_ok": "yes",
+    "rule": "English outside Quebec. In Quebec, French is the normal working language: answer a French posting in French (see variants), and expect an English requirement only where the posting says why the job needs it.",
+    "spelling": "Canadian English (colour, centre; follow the posting)"
+  },
+  "length": {"max_pages": 2, "max_pages_early_career": 2, "preferred_pages": 2, "full_pages_only": false},
+  "paper": "Letter",
+  "photo": "never",
+  "date_of_birth": "never",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "never",
+  "gender": "never",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "skills", "experience", "education", "certifications"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "neutral",
+  "references": "omit",
+  "attachments_expected": [],
+  "salary": {
+    "on_cv": false,
+    "on_form": "common",
+    "in_letter": "if_asked",
+    "framing": "gross per year (or per hour for hourly roles)",
+    "period": "year",
+    "currency": "CAD",
+    "history_question_legal": null
+  },
+  "cover_letter": {"habit": "optional", "max_pages": 1, "words_max": 400, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {
+    "show": "optional",
+    "local_scale": "Varies by province and university: GPA out of 4.0, 4.3 or 9, or percentages",
+    "rule": "State the real grade and its own scale. Never claim a Canadian GPA that no Canadian body issued."
+  },
+  "hobbies": "omit",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf_or_docx", "max_file_mb": 2},
+  "ats_common": ["Workday", "Taleo", "SAP SuccessFactors", "Greenhouse", "iCIMS"],
+  "screening_notes": "Forms ask whether you are legally entitled to work in Canada; answer from facts.work_authorisation. Never put a Social Insurance Number on any document. In Ontario, public postings by employers with 25 or more staff must state pay (a range no wider than 50,000 CAD) from 1 January 2026, so read the posting's range before quoting a figure.",
+  "silent_rejection_risk": "A photo, age or other personal details on the resume: the federal job service says a photo can lower your chances.",
+  "variants": [
+    {
+      "when": {"cv_language": "fr"},
+      "overrides": {"document_name": "CV", "cv_language": {"expected": ["fr"], "english_ok": "by_employer", "rule": "French CV for a French-language posting in Quebec.", "spelling": "French (Quebec)"}},
+      "note": "Quebec, French-language posting. Personal-data rules stay the same (Quebec Charter of Human Rights and Freedoms applies)."
+    }
+  ],
+  "changing": [
+    {"field": "salary", "direction": "Pay transparency: Ontario job postings must show pay from 1 January 2026; other provinces have or are adding similar rules (unverified beyond Ontario)", "source": "Ontario, O. Reg. 476/24, Rules and exemptions re job postings"},
+    {"field": "cv_language", "direction": "Quebec's 2022 language law (Bill 96) tightened when an employer may require a language other than French", "source": "Educaloi, Language used in the workplace in Quebec"}
+  ],
+  "contested": [
+    {"field": "address_detail", "positions": ["Job Bank: list your name, address, email and phone", "Common recruiter practice: city and province only"], "chosen": "city_country", "why": "City and province is enough to show location and keeps the street private. Leaving out the street cannot hurt."},
+    {"field": "paper", "positions": ["Canada uses US Letter for print (unverified, no source read)"], "chosen": "Letter", "why": "Unverified. ATLAS confirms it with a Canadian careers service on the next refresh."},
+    {"field": "cover_letter", "positions": ["No Canadian official source read on the cover letter habit"], "chosen": "optional", "why": "Unverified. Send one when the form allows it; ATLAS confirms on the next refresh."}
+  ],
+  "sources": [
+    {"title": "Job Bank (Government of Canada), How to write a good resume", "url": "https://www.jobbank.gc.ca/findajob/resources/write-good-resume", "accessed": "2026-11-27", "supports": ["length", "photo", "date_of_birth", "marital_status", "gender", "references", "hobbies", "address_detail", "screening_notes"], "quality": "official", "quote": "Limit your resume to two pages ... leave out any personal details such as age, weight, height, marital status, religious preference, political views ... never include your Social Insurance Number ... Don't include a picture of yourself ... it is not the norm in Canada. It can actually lower your chances ... Don't include references ... Don't include hobbies or interests ... if your hobbies relate to the position, you may include them."},
+    {"title": "Educaloi, Language used in the workplace in Quebec", "url": "https://educaloi.qc.ca/en/capsules/language-used-in-the-workplace-in-quebec/", "accessed": "2026-11-27", "supports": ["cv_language", "variants"], "quality": "official", "quote": "Employers can require knowledge of a language other than French for positions in limited circumstances. ... This offer must state why knowledge of the language is required."},
+    {"title": "Ontario, O. Reg. 476/24, Rules and exemptions re job postings", "url": "https://www.ontario.ca/laws/regulation/240476", "accessed": "2026-11-27", "supports": ["salary", "screening_notes"], "quality": "snippet", "quote": "a range of expected compensation shall not exceed an amount equivalent to $50,000 annually."}
+  ]
+}

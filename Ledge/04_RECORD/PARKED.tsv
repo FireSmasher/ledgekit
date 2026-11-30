@@ -1,0 +1,8 @@
+# PARKED. Applications stopped by a wall only the owner can lift. APPEND ONLY, never rewritten.
+#   A wall is: a CAPTCHA, an account to create, a password to type, an attestation that
+#   needs the owner's own judgement, a question no verified fact answers, or Submit while
+#   submit_mode is "park". The agent fills what it may, stops, and writes one row here.
+#   When the owner lifts the wall, append " | DONE YYYY-MM-DD: what happened" to blocked_by
+#   and set status to DONE. Never delete a row.
+#   status : OPEN | DONE | DEAD (the posting closed before the wall was lifted)
+# company	role	url	blocked_by	parked_on	status

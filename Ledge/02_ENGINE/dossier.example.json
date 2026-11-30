@@ -1,0 +1,213 @@
+{
+  "_about": "EXAMPLE dossier for an invented interview. Jane Doe (the example owner in 01_PROFILE/facts.example.json) meets Sample Analytics BV. Every company, person, number and link is made up. To try it: copy this file to 05_OUTPUT/dossiers/sample-analytics-bv-product-analyst/dossier.json and run python3 02_ENGINE/dossier.py sample-analytics-bv-product-analyst",
+  "schema_version": 1,
+  "slug": "sample-analytics-bv-product-analyst",
+  "built_on": "2026-11-27",
+  "language": "en",
+  "interview": {
+    "stage": "first",
+    "kind": "hiring_manager",
+    "format": "video",
+    "date": "2026-12-03",
+    "time": "14:00",
+    "timezone": "Europe/Amsterdam",
+    "duration_minutes": 45,
+    "language": "English",
+    "invitation": "Email from the talent team, 26 Nov 2026, asking for a 45 minute video call with the head of product analytics",
+    "what_is_tested": "Can this person do the work",
+    "lead_with": "The closest thing you have actually done, with evidence: the weekly usage report a 12-person team planned from"
+  },
+  "company": {
+    "name": "Sample Analytics BV",
+    "website": "https://www.example.com",
+    "hq": "Exampledam, Netherlands",
+    "countries": ["NL", "DE", "BE"],
+    "size": "about 180 people",
+    "founded": "2017",
+    "ownership": "private, backed by venture funds",
+    "business_model": "Sells a subscription tool that helps online shops plan stock. Customers pay per shop per month.",
+    "products": ["Stock planner", "Demand alerts"],
+    "customers": ["mid-sized online shops in Europe"],
+    "competitors": ["Example Forecasting Ltd", "Sample Stock Inc"],
+    "key_numbers": [
+      {"label": "Customers", "value": "about 1,200 shops", "as_of": "2026-09", "source": "s1"},
+      {"label": "Last funding round", "value": "EUR 20 million (Series B)", "as_of": "2026-03", "source": "s3"}
+    ],
+    "recent_news": [
+      {"date": "2026-03-14", "headline": "Sample Analytics raises EUR 20 million to expand into Germany", "why_it_matters": "The team is growing, and German shops are the new market. Ask what that means for the analytics roadmap.", "source": "s3"},
+      {"date": "2026-10-02", "headline": "Sample Analytics launches demand alerts for small shops", "why_it_matters": "A new product means new usage data to measure. This is likely the first thing the analyst works on.", "source": "s1"}
+    ],
+    "values_or_culture": ["We ship small and learn fast.", "Data beats opinions, but people make the call."],
+    "careers_page": "https://www.example.com/careers",
+    "sources": ["s1", "s2"]
+  },
+  "role": {
+    "title": "Product Analyst",
+    "team": "Product Analytics, 4 people",
+    "location": "Exampledam, Netherlands",
+    "work_model": "hybrid, 3 days in the office",
+    "posting_url": "https://www.example.com/careers/product-analyst",
+    "posting_saved": "05_OUTPUT/dossiers/sample-analytics-bv-product-analyst/posting.txt",
+    "posting_text": "Product Analyst (m/f/d)\nAbout the role: You will help our product team decide what to build next.\nWhat you will do:\n- Build and own weekly product usage reports\n- Talk to customers and turn what you hear into clear findings\n- Measure the launch of new features\n- Build simple forecasts of feature adoption\nWhat you bring:\n- Strong SQL\n- Python for data work\n- Clear writing for non-technical colleagues\n- Experience with Looker or a similar BI tool\nNice to have: Dutch.",
+    "tasks": [
+      {"text": "Build and own weekly product usage reports", "evidence": ["exp.example-gmbh.1"], "hardest": false},
+      {"text": "Talk to customers and turn what you hear into clear findings", "evidence": ["exp.example-gmbh.2"], "hardest": false},
+      {"text": "Measure the launch of new features", "evidence": [], "hardest": true},
+      {"text": "Build simple forecasts of feature adoption", "evidence": ["proj.demand-forecast.1"], "hardest": false}
+    ],
+    "requirements": [
+      {"text": "Strong SQL", "must": true, "match": "strong", "evidence": ["exp.example-gmbh.1", "cert.sql-example"]},
+      {"text": "Python for data work", "must": true, "match": "strong", "evidence": ["exp.example-gmbh.1"]},
+      {"text": "Clear writing for non-technical colleagues", "must": true, "match": "partial", "evidence": ["exp.example-gmbh.2"]},
+      {"text": "Experience with Looker or a similar BI tool", "must": true, "match": "gap", "evidence": []},
+      {"text": "Dutch", "must": false, "match": "partial", "evidence": []}
+    ],
+    "keywords": ["usage reports", "feature adoption", "customer findings", "SQL"],
+    "pay_band": {"published": true, "min": 48000, "max": 58000, "currency": "EUR", "period": "year", "source": "s2"}
+  },
+  "interviewers": [
+    {
+      "name": "Alex Example",
+      "title": "Head of Product Analytics",
+      "function": "hiring_manager",
+      "found": true,
+      "profile_url": "https://www.example.com/team/alex-example",
+      "background": "Six years in analytics at two software companies, led the analytics team here since 2024 (own public profile).",
+      "recent_public_posts": [
+        {"date": "2026-10-05", "topic": "How the team measured the first month of demand alerts", "source": "s4"}
+      ],
+      "what_they_test": "Whether you can take a messy product question and turn it into a number the team trusts",
+      "lead_with": "The weekly report and how the team used it to plan",
+      "common_ground": [
+        {"text": "Both built weekly usage reporting that a product team planned from", "facts_used": ["exp.example-gmbh.1"]}
+      ],
+      "sources": ["s4"]
+    },
+    {
+      "name": "",
+      "title": "A second person from the product team (named in the invite as 'a colleague')",
+      "function": "peer",
+      "found": false,
+      "profile_url": "",
+      "background": "Not found. The invitation does not give a name.",
+      "recent_public_posts": [],
+      "what_they_test": "Would I like working next to this person",
+      "lead_with": "Curiosity about their real day",
+      "common_ground": [],
+      "sources": []
+    }
+  ],
+  "opening_answer": {
+    "text": "I am a product analyst at heart. At Example GmbH I built the weekly usage report in SQL and Python that our 12-person product team used to plan every sprint, and I ran 14 customer interviews for the head of product. Before that I tracked about 300 shipments a month in operations, which taught me to spot the late ones early. Your demand alerts launch is exactly the kind of thing I want to measure next.",
+    "seconds": 45,
+    "facts_used": ["exp.example-gmbh.1", "exp.example-gmbh.2", "exp.sample-logistics.1"]
+  },
+  "evidence_cards": [
+    {
+      "id": "card-report",
+      "title": "The weekly usage report",
+      "situation": "The product team planned sprints from guesses about which features were used.",
+      "action": "Built a weekly usage report in SQL and Python and sent it before each planning meeting.",
+      "result": "The 12-person product team used it to plan each sprint.",
+      "facts_used": ["exp.example-gmbh.1"],
+      "fits_tasks": ["Build and own weekly product usage reports"]
+    },
+    {
+      "id": "card-interviews",
+      "title": "Fourteen customer interviews",
+      "situation": "The head of product wanted to know why some customers stopped using a feature.",
+      "action": "Ran 14 customer interviews and wrote up the findings.",
+      "result": "A summary the head of product could act on.",
+      "facts_used": ["exp.example-gmbh.2"],
+      "fits_tasks": ["Talk to customers and turn what you hear into clear findings"]
+    },
+    {
+      "id": "card-forecast",
+      "title": "The demand forecast",
+      "situation": "A course project in a team of 4, forecasting weekly demand for a sample retailer.",
+      "action": "Owned the forecasting model.",
+      "result": "Graded 1st of 22 teams.",
+      "facts_used": ["proj.demand-forecast.1"],
+      "fits_tasks": ["Build simple forecasts of feature adoption"]
+    }
+  ],
+  "likely_questions": [
+    {
+      "question": "How would you measure whether demand alerts is a success?",
+      "why_likely": "It is the hardest task for you and the newest product, and the manager posted about it.",
+      "answer_outline": ["Ask what the team wants alerts to change: fewer stock-outs, more logins, or both", "Pick one main number and two guard numbers", "Compare shops that switched it on with similar shops that did not", "Say plainly you have not run a launch measurement yet, then show how the weekly report work carries over"],
+      "facts_used": ["exp.example-gmbh.1"],
+      "card": "card-report",
+      "seconds": 90
+    },
+    {
+      "question": "Why Sample Analytics?",
+      "why_likely": "Every first interview asks it.",
+      "answer_outline": ["You like products where data changes a real decision", "Stock planning is close to the shipment tracking you did", "The move into Germany means new questions to answer"],
+      "facts_used": ["exp.sample-logistics.1"],
+      "card": "",
+      "seconds": 45
+    },
+    {
+      "question": "Have you used Looker?",
+      "why_likely": "It is a must-have in the posting and a gap for you.",
+      "answer_outline": ["No, not yet", "You built the same kind of weekly report in SQL and Python", "You would do the free Looker course before the start date"],
+      "facts_used": ["exp.example-gmbh.1"],
+      "card": "card-report",
+      "seconds": 40
+    }
+  ],
+  "honest_gaps": [
+    {"gap": "No Looker or other BI tool", "name_it": "I have not used Looker.", "instead": "I built the same reports straight from SQL and Python.", "close_it": "I would finish the vendor's free course before my first day."},
+    {"gap": "Dutch is at A2", "name_it": "My Dutch is basic, A2.", "instead": "I work in English and my written English is certified at C1.", "close_it": "I am taking a course and can say where it stands."}
+  ],
+  "money": {
+    "country_average": "EUR 50,000 to 55,000 a year for this role in Exampledam (example figure)",
+    "posting_says": "EUR 48,000 to 58,000 a year",
+    "company_signal": "Raised a Series B this year, hiring in two countries",
+    "floor": 50000,
+    "ask": 56000,
+    "ceiling": 58000,
+    "currency": "EUR",
+    "period": "year",
+    "sentence_to_say": "Based on the band in the posting and what the role asks, I am looking for 56,000 euros a year.",
+    "deflection": "I saw the band in the posting. Where in that band do people usually start in this team?",
+    "cost_of_a_low_number": "Each 1,000 euros given away now is also lost from every raise built on top of it.",
+    "sources": ["s2"]
+  },
+  "questions_to_ask": [
+    {"question": "What is the one number the team most wants demand alerts to move?", "for_whom": "Alex Example", "why": "Shows you read the launch post and think in measures."},
+    {"question": "How does the team choose what goes in the weekly report, and who reads it?", "for_whom": "Alex Example", "why": "This is the core task; the answer tells you how much you would own."},
+    {"question": "What does a normal week look like for you in this team?", "for_whom": "the colleague", "why": "Peers answer this honestly and it is a warm question."},
+    {"question": "What would make the first three months a clear success?", "for_whom": "Alex Example", "why": "Tells you what you are judged on."},
+    {"question": "How will the move into Germany change the analytics work?", "for_whom": "Alex Example", "why": "Links the news to the role."},
+    {"question": "Which BI tool does the team use day to day, and who looks after it?", "for_whom": "the colleague", "why": "Faces the Looker gap head on."}
+  ],
+  "things_not_to_say": [
+    {"phrase": "I am fluent in Dutch", "why": "Not true. Your Dutch is A2.", "say_instead": "My Dutch is basic, A2, and I am learning."},
+    {"phrase": "led the team", "why": "You did not manage people.", "say_instead": "owned the model in a team of 4"},
+    {"phrase": "I cut report time by 40 per cent", "why": "That line has no proof yet, so it is not a verified fact.", "say_instead": "Leave it out until you can show the source."}
+  ],
+  "logistics": {
+    "join_link_or_address": "https://meet.example.com/abc-defg-hij",
+    "travel_minutes": 0,
+    "arrive_by": "13:50, link open and camera tested",
+    "bring": ["water", "a notebook and pen"],
+    "dress": "smart casual, plain top",
+    "tech_check": {"camera": "test 10 minutes before", "microphone": "headset on", "quiet room": "door closed", "charger": "plugged in"},
+    "documents": ["the CV you sent", "this pack", "the posting"],
+    "contact_for_problems": "the talent team address in the invitation"
+  },
+  "after": {
+    "thank_you_draft": "Hi Alex, thank you for the time today. I enjoyed hearing how the team picked the first measure for demand alerts, and it made me keen to help with the next launch. Best wishes, Jane",
+    "send_by": "2026-12-04 12:00",
+    "follow_up_on": "2026-12-10"
+  },
+  "sources": [
+    {"id": "s1", "title": "Sample Analytics BV, About us and product pages", "url": "https://www.example.com/about", "accessed": "2026-11-27", "kind": "company_site"},
+    {"id": "s2", "title": "Product Analyst posting", "url": "https://www.example.com/careers/product-analyst", "accessed": "2026-11-27", "kind": "posting"},
+    {"id": "s3", "title": "Example News: Sample Analytics raises EUR 20 million", "url": "https://news.example.org/sample-analytics-series-b", "accessed": "2026-11-27", "kind": "news"},
+    {"id": "s4", "title": "Alex Example, public profile and post on demand alerts", "url": "https://www.example.com/team/alex-example", "accessed": "2026-11-27", "kind": "profile"}
+  ],
+  "checks": {}
+}

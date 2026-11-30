@@ -1,0 +1,49 @@
+{
+  "country_code": "NL",
+  "country_name": "Netherlands",
+  "last_reviewed": "2026-11-27",
+  "review_after_days": 7,
+  "status": "partial",
+  "document_name": "CV",
+  "cv_language": {"expected": ["nl", "en"], "english_ok": "if_posting_in_english", "rule": "Write in Dutch unless the posting is in English or says English is fine. The letter follows the same rule.", "spelling": "follow the posting"},
+  "length": {"max_pages": 2, "max_pages_early_career": 2, "full_pages_only": false},
+  "paper": "A4",
+  "photo": "optional",
+  "date_of_birth": "omit",
+  "nationality_line": "with_permit_only",
+  "work_permit_line": "one_line_header",
+  "marital_status": "omit",
+  "gender": "omit",
+  "address_detail": "city_country",
+  "date_format": "MMM YYYY",
+  "section_order": ["contact", "summary", "education", "experience", "skills", "languages", "interests"],
+  "education_first_early_career": true,
+  "summary": "optional",
+  "europass": "accepted",
+  "references": "on_request",
+  "salary": {"on_cv": false, "on_form": "common", "in_letter": "if_asked", "framing": "gross per month, with the 8 percent holiday allowance on top; say which one you quote", "period": "month", "currency": "EUR", "history_question_legal": null},
+  "cover_letter": {"habit": "expected", "max_pages": 1, "words_max": 350, "tone": "moderate", "date_and_place": false, "selection_criteria": false},
+  "signature": {"cv": "no", "letter": "no", "date_and_place_on_cv": false},
+  "grades": {"show": "include", "local_scale": "1 to 10, 10 best, 6 or more is a pass, 8 or more is strong", "rule": "Always give the scale and which end is best. Never claim an equivalence that no official body issued."},
+  "hobbies": "include",
+  "layout": {"one_column": true, "no_tables_or_text_boxes": true, "font_pt_min": 10, "file_format": "pdf", "max_file_mb": 2},
+  "ats_common": ["Workday", "Recruitee", "Greenhouse"],
+  "screening_notes": "Motivation is one of the most important selection criteria here, so the letter carries real weight. Employers reply fairly quickly; a polite phone follow-up after 14 days of silence is normal. References and certificates are not attached; bring them to the interview.",
+  "silent_rejection_risk": "A letter in English for a Dutch posting that did not invite English, or no letter at all.",
+  "variants": [
+    {"when": {"cv_language": "nl"}, "overrides": {"document_name": "CV", "date_format": "MM/YYYY"}, "note": "Dutch language CV. Date style for Dutch CVs is unverified; ATLAS to confirm."}
+  ],
+  "changing": [
+    {"field": "date_of_birth", "direction": "A date of birth in the personal details block was traditional; Dutch career guidance now says it is not needed and can invite age bias.", "source": "Ledge country norms research, Netherlands section"}
+  ],
+  "contested": [
+    {"field": "photo", "positions": ["More common than in the UK, not a red flag", "Not expected, and equal treatment law forbids choosing by looks or origin"], "chosen": "optional in the gate; FORGE leaves it out unless the owner sets facts.identity.photo and asks for it", "why": "Leaving a photo out is at worst a little unusual; adding one where it is unwelcome is the harder error."}
+  ],
+  "unverified": ["work_permit_line", "date_format", "europass", "ats_common", "cover_letter.words_max", "layout.font_pt_min"],
+  "sources": [
+    {"title": "EURES, living and working conditions, Netherlands", "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-netherlands_en", "accessed": "2026-11-27", "supports": ["length", "paper", "section_order", "cover_letter", "cv_language", "references", "hobbies", "screening_notes"], "quality": "official", "quote": "Should normally contain a maximum of two pages (A4 format). Cover letters are in Dutch (unless indicated otherwise) and typed on one sheet of A4. References and copies of certificates need not be attached. These can be taken with you to the interview."},
+    {"title": "NVP Sollicitatiecode 2020 (Dutch recruitment code)", "url": "https://www.stvda.nl/-/media/stvda/downloads/publicaties/2020/2020-nvp-sollicitatiecode.pdf", "accessed": "2026-11-27", "supports": ["gender", "marital_status", "nationality_line", "date_of_birth", "photo", "references"], "quality": "official", "quote": "Algemene wet gelijke behandeling (ter zake van godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat) ... Wet gelijke behandeling op grond van leeftijd bij de arbeid. Indien een referentie wordt opgevraagd bij derden ... wordt daartoe aan de sollicitant vooraf om toestemming gevraagd."},
+    {"title": "Business.gov.nl, paying holiday allowance to your staff", "url": "https://business.gov.nl/staff/terms-of-employment/paying-holiday-allowance-to-your-staff/", "accessed": "2026-11-27", "supports": ["salary"], "quality": "official", "quote": "Your employee is entitled to at least 8% holiday allowance on their gross annual salary for the past year."},
+    {"title": "Ledge country norms research, Netherlands section (CV.nl on date of birth)", "url": "https://www.cv.nl/blog/geboortedatum-leeftijd-cv", "accessed": "2026-08-17", "supports": ["date_of_birth", "photo", "grades"], "quality": "old_note", "quote": "Date of birth is traditional in the personal details block but Dutch career guidance now says it is not required and can invite age discrimination."}
+  ]
+}

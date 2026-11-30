@@ -1,0 +1,66 @@
+{
+  "_about": "EXAMPLE config for an invented person, Jane Doe. Every value is made up. Onboarding writes your own 00_ME/ledge.config.json in this shape; 00_ME/CONFIG.md explains each field. While only this example exists, Ledge runs with a loud warning and never submits anything.",
+  "system_name": "",
+  "owner": {
+    "name": "Jane Doe",
+    "preferred_name": "Jane",
+    "own_email": "jane.doe@example.com",
+    "linkedin": "https://www.linkedin.com/in/jane-doe-example"
+  },
+  "ledge_home": "~/Documents/Agents/Ledge",
+  "submit_mode": "park",
+  "supervised_ramp": {"required_supervised_submits": 10, "done": 0},
+  "goals": {
+    "headline": "A full-time data analyst role in the Netherlands or the United States, starting by September 2027.",
+    "target_roles": [
+      {"title": "Data Analyst", "why": "two internships built on SQL and Python reporting", "track": "A"},
+      {"title": "Product Analyst", "why": "built the usage report a product team planned with", "track": "A"}
+    ],
+    "reach_roles": {"share_of_applications": 0.2, "examples": ["Analytics Engineer"], "why": "EXAMPLE: one step up is worth a few tries"},
+    "timeline": {"search_start": "2027-01-04", "offer_by": "2027-05-31", "start_by": "2027-09-01"},
+    "deal_breakers": ["EXAMPLE: no roles that need a security clearance"],
+    "success_90_days": {"applications": 120, "interviews": 10, "final_rounds": 3, "offers": 1, "note": "EXAMPLE: one offer by the end of May"},
+    "five_year": {"A": "lead a small analytics team that ships reporting people use", "default": "lead a small analytics team that ships reporting people use"}
+  },
+  "tracks": [
+    {
+      "id": "A",
+      "label": "Full-time data and product analyst roles",
+      "kind": "full-time",
+      "countries": ["NL", "US"],
+      "cities": [],
+      "start_window": "2027-07-01 to 2027-09-01",
+      "daily_floor": 1,
+      "daily_ceiling": 5,
+      "language_bars": {"Dutch": "A2"},
+      "kill_rules": ["EXAMPLE: the posting needs five or more years of experience"],
+      "role_families": ["data analytics", "product analytics"]
+    }
+  ],
+  "metrics": {"daily_floor": 1, "daily_ceiling": 20, "weekly_target": 15, "target_interview_rate": 0.08, "stale_days": 21, "posting_watch": true},
+  "style": {"no_em_dashes": true, "cv_pages": 1, "letter_words_max": 450, "link_colour": "#1155CC"},
+  "salary": {
+    "currency": "EUR",
+    "floor": 36500,
+    "target": 43500,
+    "per_market_notes": "EXAMPLE: quote gross per year; ask near the top of a published band",
+    "per_market": [
+      {"country": "US", "currency": "USD", "period": "year", "floor": 61500, "target": 72500, "source": "EXAMPLE: a salary survey, read 2026-11-27"}
+    ]
+  },
+  "sweep": {"title_exclude": ["Senior", "Principal"], "posted_max_days": 30, "arbeitsagentur": true, "germany_careers": false, "germany_sectors": []},
+  "schedule": {
+    "timezone": "Europe/Amsterdam",
+    "enabled": [],
+    "apply_batch": "15 5-8 * * 1-5",
+    "daily_hunt": "0 9 * * 1-5",
+    "evening_inbox": "0 21 * * *",
+    "nightly_checks": "0 23 * * *",
+    "monday_deep": "0 8 * * 1",
+    "monthly_contradiction": "0 8 1 * *",
+    "posting_watch": "30 7 * * *",
+    "atlas_weekly_norms": "0 7 * * 0"
+  },
+  "models": {"heavy": "opus", "medium": "sonnet", "mechanical": "haiku"},
+  "gmail": {"label": "Ledge/Swept", "sweep_query": "", "allow_self_send": false}
+}

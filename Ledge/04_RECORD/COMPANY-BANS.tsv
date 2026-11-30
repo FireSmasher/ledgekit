@@ -1,0 +1,7 @@
+# COMPANY BANS. A company the owner ruled OUT, permanently, in their own words. APPEND ONLY, never rewritten.
+# Different from a VOID row (one application withdrawn) or a REJECTED row (they said no):
+# this means DO NOT BUILD ANOTHER APPLICATION HERE, under ANY role or posting, ever, until
+# an entry here is explicitly superseded by a new row naming the owner's reversal.
+# Only the owner adds a row. The agent never bans a company on its own judgement.
+#   quote  : the owner's exact words. source : where they said it (file and heading, or date of the chat).
+# company	ruled_on	quote	source
