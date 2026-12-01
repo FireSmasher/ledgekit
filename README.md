@@ -19,7 +19,7 @@ LedgeKit turns Claude, an AI assistant, into your own job search helper that run
 
 ## See it work
 
-**The 64 second ad** (sound on, subtitles built in). Press play:
+**The 64 second ad** (sound on, subtitles built in). Press play, or skip to **0:14** to see what Ledge is:
 
 https://github.com/user-attachments/assets/f351eac4-a324-4305-9abc-4ca75597ae1f
 
