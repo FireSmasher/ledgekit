@@ -19,7 +19,12 @@ LedgeKit turns Claude, an AI assistant, into your own job search helper that run
 
 ## See it work
 
-**Video coming soon.**
+**The 64 second ad** (sound on, subtitles built in). Click the picture to play it:
+
+[![LedgeKit ad: click to play](media/ledgekit-ad-poster.jpg)](media/ledgekit-ad.mp4)
+
+Everyone, every company and every hiring story in the ad is made up for the demo. Full credits and
+licences: [media/CREDITS.md](media/CREDITS.md).
 
 ## What you need
 
